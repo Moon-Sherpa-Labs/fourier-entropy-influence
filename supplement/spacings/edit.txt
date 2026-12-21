@@ -1,0 +1,5 @@
+bits 1 {'pairs': 16}
+bits 2 {'pairs': 256, 'families': 128, 'positive raw lower': 16, 'truncated': 384}
+bits 3 {'pairs': 65536, 'families': 90112, 'positive raw lower': 19968, 'truncated': 360448}
+Real derivative negative control 1/4 1/16
+Unit real counterexample, upper and required lower 1/8 1/2

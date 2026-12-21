@@ -1,0 +1,11 @@
+Exact determinant and moment comparisons on all signs, selected biases 1584
+Original false comparison, failures vs total 80 192
+Mixed nonempty comparison by exact transforms, positive vs total 624 1536
+Corrected integrated lower coefficient on [1/6,1/2] 14813807/15049359360
+Control multiplier by exact matched-moment laws 24
+n 4 I upper 0.75 A/I lower 0.000868056
+n 16 I upper 0.125 A/I lower 0.00651042
+n 128 I upper 0.00952148 A/I lower 0.0904558
+n 2048 I upper 0.000498772 A/I lower 1.73954
+n 1000000 I upper 9.09567e-07 A/I lower 867.985
+PASS. Full two and three bit signs only. No selection of a large random table.

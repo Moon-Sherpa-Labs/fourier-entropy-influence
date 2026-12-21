@@ -1,0 +1,6 @@
+nodes 16 max mismatch 3.663e-05 Y(2/3) 0.529132 2A 0.93480198 KL 0.58208395
+nodes 32 max mismatch 2.4e-06 Y(2/3) 0.529132 2A 0.9348022 KL 0.58204993
+nodes 64 max mismatch 1.544e-07 Y(2/3) 0.529132 2A 0.9348022 KL 0.58204769
+nodes 96 max mismatch 3.081e-08 Y(2/3) 0.529132 2A 0.9348022 KL 0.58204756
+Kernel checks including shifted singularity, zero, and large inputs 18
+PASS. Numerical quadrature and differences, not certified integration.

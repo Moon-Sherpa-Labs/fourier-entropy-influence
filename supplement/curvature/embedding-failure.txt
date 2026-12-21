@@ -1,0 +1,13 @@
+two sites, integer tables 625 nonzero private spikes 17524
+two-corner arrays, orders 2..5 16 includes 4 full two-site diagonal orbits
+Traceback (most recent call last):
+  File "curvature/embedding_checks.py", line 114, in <module>
+    main()
+  File "curvature/embedding_checks.py", line 109, in main
+    masks+=repeats(C,L)
+           ^^^^^^^^^^^^
+  File "curvature/embedding_checks.py", line 70, in repeats
+    need(tuple(p)==row)
+  File "sampling/common.py", line 10, in need
+    raise AssertionError(msg)
+AssertionError: ()

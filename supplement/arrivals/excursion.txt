@@ -1,0 +1,7 @@
+depth, K, slots, max width, fine variance, log cost 0 1 1 2 1 0.0
+depth, K, slots, max width, fine variance, log cost 1 2 7 4 3/4 0.2599302
+depth, K, slots, max width, fine variance, log cost 2 2 43 6 9/16 0.599421
+depth, K, slots, max width, fine variance, log cost 3 3 820 8 343/512 1.3485659
+depth, K, slots, max width, fine variance, log cost 4 3 7381 10 2401/4096 1.9815589
+depth, K, slots, max width, fine variance, log cost 5 4 271453 12 759375/1048576 3.287713
+Address exact second and fourth moments and small-ball tests 255

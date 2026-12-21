@@ -1,0 +1,9 @@
+One-step samples at diagnostic L=8, lambda=1 720 max difference of quadratures 4e-16, positive overshoot 0
+Taylor coefficients w^2, wh 1 0 0.05 -0.0012420922 0
+Taylor coefficients w^2, wh 9 -4 0.1 -0.0037783057 -0.0093964884
+Taylor coefficients w^2, wh 1000 24 0.03 -8.1957158e-05 0.0026295065
+Preserved failure at lambda=0, L=4, s=1, z=h=0, w=.02, delta=1/16 quadratic 0.0001383775 actual excess 5.4985169e-08
+k 1 nonempty unordered event pairs 6 largest nontrivial ratio 0.98528653
+k 2 nonempty unordered event pairs 120 largest nontrivial ratio 0.98528653
+k 3 nonempty unordered event pairs 32640 largest nontrivial ratio 0.98698388
+PASS. Exact pair/transform identities. Numerical induction tests do not fix proof constants.

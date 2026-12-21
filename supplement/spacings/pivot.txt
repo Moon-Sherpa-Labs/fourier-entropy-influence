@@ -1,0 +1,8 @@
+Site/sensitivity comparisons and weighted lists {'functions': 290, 'first and second': 1708, 'weighted lists': 1152, 'triple equal': 112, 'triple smaller': 72, 'triple larger': 72}
+Balanced seeds through three bits under one more majority {'occupied': 4344, 'uncoverable': 3630, 'gate comparisons': 78}
+height, E best matched sites/I 1 0.83333333
+height, E best matched sites/I 2 0.72048611
+height, E best matched sites/I 3 0.639981
+height, E best matched sites/I 4 0.5792891
+height, E best matched sites/I 5 0.53108532
+height, E best matched sites/I 6 0.49102618

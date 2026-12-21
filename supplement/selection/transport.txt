@@ -1,0 +1,8 @@
+Every order and fixing for specified selections. Mass moments exact. Logarithms numerical.
+n 0 selections 8 visited states with multiplicity 8
+n 1 selections 16 visited states with multiplicity 48
+n 2 selections 88 visited states with multiplicity 1144
+n 3 selections 2256 visited states with multiplicity 178224
+Order example (-1, -1, -1, -1, -1, -1, -1, 1) initial label 1 same final sign (-1, -1)
+Selected masses in orders 01, 10: ['1/10', '0'] ['0', '0']
+PASS transport at four retentions including 1

@@ -1,0 +1,27 @@
+Continuous full-rank retention. Exact rational differences.
+m 1 first terms 1.000000 0.000000 mean 0.000000
+m 2 first terms 0.500000 0.333333 0.166667 mean 0.666667
+m 3 first terms 0.333333 0.400000 0.200000 0.066667 mean 1.000000
+m 7 first terms 0.142857 0.461538 0.230769 0.104895 0.041958 mean 1.500000
+m 16 first terms 0.062500 0.483871 0.241935 0.116796 0.054227 mean 1.764706
+m 64 first terms 0.015625 0.496063 0.248031 0.123024 0.060520 mean 1.938462
+m 256 first terms 0.003906 0.499022 0.249511 0.124510 0.062010 mean 1.984436
+Finite words with deterministic tie-breaking. Group support numerators.
+2 3 2080 1344 672
+3 3 89440 104160 51744 16800
+4 2 18696 27664 13088 4976 1112
+5 2 251248 462736 213856 88096 27696 4944
+Independent bit-noise integral. Rounded rectangle bounds with a tail allowance.
+mu 0.5 log2(m) 8 range 0.629605 0.679890 limiting 0.637734
+mu 0.5 log2(m) 16 range 0.621102 0.670902 limiting 0.637734
+mu 0.5 log2(m) 32 range 0.617240 0.666809 limiting 0.637734
+mu 0.5 log2(m) 64 range 0.615419 0.664874 limiting 0.637734
+mu 1.0 log2(m) 8 range 0.443322 0.483915 limiting 0.435267
+mu 1.0 log2(m) 16 range 0.428871 0.468423 limiting 0.435267
+mu 1.0 log2(m) 32 range 0.422435 0.461492 limiting 0.435267
+mu 1.0 log2(m) 64 range 0.419434 0.458250 limiting 0.435267
+mu 3.0 log2(m) 8 range 0.159822 0.178826 limiting 0.125575
+mu 3.0 log2(m) 16 range 0.137357 0.154026 limiting 0.125575
+mu 3.0 log2(m) 32 range 0.127558 0.143165 limiting 0.125575
+mu 3.0 log2(m) 64 range 0.123023 0.138126 limiting 0.125575
+PASS. Distinct rank experiments. No finite calculation proves the limit.

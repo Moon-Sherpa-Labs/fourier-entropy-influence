@@ -1,0 +1,4 @@
+Exact conditional coefficients {'usable': 1181, 'both usable': 253, 'cuts': 1536, 'offset': 2392}
+Hypothetical adaptive experiment {'positions': 22, 'positive events': 410, 'marked inputs': 1632}
+Shifted sign sums 234
+Character lists, orthogonal pairs 10 5501

@@ -1,0 +1,1 @@
+Independent-copy maxima and near matches {'signs': 390, 'pairs': 308548, 'cuts': 8452, 'rare tests': 4}

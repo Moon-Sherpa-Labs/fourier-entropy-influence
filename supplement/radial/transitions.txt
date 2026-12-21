@@ -1,0 +1,7 @@
+Complete sign profiles for n=1..12 16380 multiple transitions 16200
+Exact joint walk comparisons, 2,4,6,8 steps on n<=7 2032
+Four numerical entropy decompositions per profile. Natural logs.
+Additional sampled signs 150
+Largest H minus sum H_r at multiple transitions (diagnostic) -0.001818549 n 12
+No use of subadditivity over thresholds or of any pruning rule.
+Alternating two-bit sign, cancellation variance 1/2, M loss 2 ln(2).

@@ -1,0 +1,7 @@
+k first last min max numerical scaled beta 1 0.14086039 0.11187879 0.04808783 0.17965788
+k first last min max numerical scaled beta 2 0.03843924 0.03210483 0.01266933 0.05393221
+k first last min max numerical scaled beta 3 0.00596229 0.01105937 0.00168485 0.01105937
+k first last min max numerical scaled beta 4 0.00071631 0.00088311 0.00021626 0.00153094
+adjacent even sizes, increasing, decreasing 64 44 20
+general conditional marker symmetry tables 276
+PASS. Small-size inequalities only. The very large intervals for the existence proof were not searched.

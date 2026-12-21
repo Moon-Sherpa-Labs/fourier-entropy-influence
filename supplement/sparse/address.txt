@@ -1,0 +1,16 @@
+reports 0 data bit 0 cost positive False
+reports 4 data bit 1 cost positive True
+reports 6 data bit 3 cost positive True
+reports 7 data bit 0 cost positive True
+reports 8 data bit 2 cost positive True
+exact agreement on individual report histories 465
+old small-r comparison insufficient at exp(-10), corrected slack 6/25 in ratio
+first harmonic-envelope cycle 32 and decreasing obstruction condition thereafter
+k 64 no qualifying cycle, retained from first failed run
+k 68 cycles 32 to 32 per-site total over influence at least 1/8
+k 128 cycles 35 to 62 per-site total over influence at least 7/2
+k 256 cycles 38 to 126 per-site total over influence at least 89/8
+k 512 cycles 41 to 254 per-site total over influence at least 107/4
+k 1024 cycles 44 to 510 per-site total over influence at least 467/8
+single-control binomial comparisons 80
+PASS. All probability, coefficient and cost checks exact. Large k tests use formulas.

@@ -1,0 +1,16 @@
+s 2.5 scaled Gaussian at d=8,512,32768 and limiting constant 0.53426314 0.61090357 0.60949776 0.60631004
+s 5.0 scaled Gaussian at d=8,512,32768 and limiting constant 83.175073 2725.6811 3841.7272 3895.7673
+s 10.0 scaled Gaussian at d=8,512,32768 and limiting constant 3.9925863e+09 1.7820257e+30 5.8384869e+34 1.280513e+35
+k d log inverse mass, scaled lower probability, deficit, scaled M(5)
+32 1 3.7297002 0.024000029 0.30714947 3.6892926
+64 3 8.1234403 0.037491643 0.27906008 20.884452
+128 5 13.089246 0.023462413 0.22965352 23.922539
+256 10 23.333881 0.032370591 0.22602332 79.628752
+512 16 35.815016 0.030509148 0.18797888 126.3513
+768 24 52.177531 0.030058243 0.16768872 183.2544
+four selectors, k 6 sum lost vertices, obscured crossings, max TV 2 56 0.66666667
+four selectors, k 7 sum lost vertices, obscured crossings, max TV 2 58 0.66666667
+four selectors, k 8 sum lost vertices, obscured crossings, max TV 33 732 0.66666667
+four selectors, k 9 sum lost vertices, obscured crossings, max TV 35 912 0.66666667
+four selectors, k 10 sum lost vertices, obscured crossings, max TV 2 80 0.66666667
+PASS. Finite signs and integer spectra. Moment, entropy and limit comparisons numerical.

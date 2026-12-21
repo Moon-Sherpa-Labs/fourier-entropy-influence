@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "spacings/mask_checks.py", line 67, in <module>
+    for a in (Fr(1,4),Fr(1,2),Fr(2,3)):check(w,f,a,cc)
+                                       ^^^^^^^^^^^^^^^
+  File "spacings/mask_checks.py", line 52, in check
+    need(totalmass==norm==1 and change<=1)
+  File "sampling/common.py", line 10, in need
+    raise AssertionError(msg)
+AssertionError: ()

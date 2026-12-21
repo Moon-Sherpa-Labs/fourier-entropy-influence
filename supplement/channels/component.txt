@@ -1,0 +1,9 @@
+n 0 global 2 additional passing 0 failures of component bound hypothesis 0 positive excess atoms 0
+n 1 global 4 additional passing 0 failures of component bound hypothesis 0 positive excess atoms 0
+n 2 global 32 additional passing 0 failures of component bound hypothesis 0 positive excess atoms 0
+n 3 global 848 additional passing 624 failures of component bound hypothesis 576 positive excess atoms 664
+edgeless address passes additions but fails independence
+edgeless one-exception sign fails at empty and u=3, actual ratio 1/9 product 1/81
+fixed-degree equality at n 4 support size 4
+fixed-degree equality at n 6 support size 4
+PASS. Exact additions, extension counts and reverse sums. Numerical log bounds.

@@ -1,0 +1,5 @@
+22 positive terms, arctangents by 32 terms. Rational enclosures passed.
+0.9799793877378 < z < 0.9799793877379
+2.87136350144 < u < 2.87136350145
+0.4875681104 < shift < 0.4875681105
+1.2851927207 < minimax factor < 1.2851927208

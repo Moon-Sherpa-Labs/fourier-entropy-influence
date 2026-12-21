@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "spacings/tilt_checks.py", line 138, in <module>
+    for a in (Fr(1,4),Fr(2,3)):general(w,a,cc)
+                               ^^^^^^^^^^^^^^^
+  File "spacings/tilt_checks.py", line 49, in general
+    need(norm==1)
+  File "sampling/common.py", line 10, in need
+    raise AssertionError(msg)
+AssertionError: ()

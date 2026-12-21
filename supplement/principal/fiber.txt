@@ -1,0 +1,5 @@
+n 1 sign and nonempty fixed sets, strict variation comparisons 4 0
+n 2 sign and nonempty fixed sets, strict variation comparisons 48 4
+n 3 sign and nonempty fixed sets, strict variation comparisons 1792 612
+constructed grid tables, nonnegative 848 149
+PASS. Exact rational moments and control realizations. Log estimates numerical.

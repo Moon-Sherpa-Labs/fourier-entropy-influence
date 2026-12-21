@@ -1,0 +1,4 @@
+Gram, flip, weighted energy and reciprocal scaling: 278 signs and 150 other unit fields
+Two bits. Exact Gram and kernel, numerical equality and rank-one slack
+p=36,11,11,6 /64. a=0.7376837984 b=0.5203758501 H=1.1508997302 E=0.5664810875 D=0.5844186427
+Stationary unequal direction weights, dimensions 1 to 5. Numerical Gibbs equality.

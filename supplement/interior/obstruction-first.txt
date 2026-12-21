@@ -1,0 +1,7 @@
+Exact determinant and moment comparisons on all signs, selected biases 1584
+Traceback (most recent call last):
+  File "interior/obstruction_checks.py", line 47, in <module>
+    need(block_A(f,X+C)>=m*(1-m)*block_A(g,X))
+  File "sampling/common.py", line 10, in need
+    raise AssertionError(msg)
+AssertionError: ()

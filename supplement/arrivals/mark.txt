@@ -1,0 +1,4 @@
+Positive-energy field/rate pairs 1464 joint mark entries 140060 zero-energy fields 28
+n, largest observed sign ratio, max D/I on ties 1 0.0 0.0
+n, largest observed sign ratio, max D/I on ties 2 1.3862944 0.0
+n, largest observed sign ratio, max D/I on ties 3 2.0488665 0.1964383

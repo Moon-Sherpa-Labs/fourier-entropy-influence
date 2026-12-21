@@ -1,0 +1,12 @@
+Thresholds through n=80 3240 moments integer checked through order 8 29160
+Also full-table Walsh transforms of all such thresholds through n=9.
+n 1 symmetric signs 4 max bits per flip (display) 0.00000000
+n 2 symmetric signs 8 max bits per flip (display) 2.00000000
+n 3 symmetric signs 16 max bits per flip (display) 2.95588958
+n 4 symmetric signs 32 max bits per flip (display) 3.40247555
+n 6 symmetric signs 128 max bits per flip (display) 3.73976402
+n 9 symmetric signs 1024 max bits per flip (display) 3.86733313
+n 13 symmetric signs 16384 max bits per flip (display) 3.91372878
+All symmetric signs n=1..13 32764 full transforms 1020 exact entropy comparisons 252
+Exact failed standalone estimate uniform n 8 r 3
+Exact failed standalone estimate degree n 6 r 0

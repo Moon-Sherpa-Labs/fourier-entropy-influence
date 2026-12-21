@@ -1,0 +1,8 @@
+signs 278 two-bit weight tables 80 time pairs with mark and current output 6682 strict likelihood loss 480
+reversal odds 5/3 2324/2529 15 1 conditional path event 1/125
+address length 1 conditional tail at k ln 2 0.00000000
+address length 2 conditional tail at k ln 2 0.15625000
+address length 3 conditional tail at k ln 2 0.21460819
+address length 6 conditional tail at k ln 2 0.25844008
+address length 10 conditional tail at k ln 2 0.26388166
+PASS. Direct signs for address lengths 1 to 3, polynomial integrals through 6, formulas through 10.

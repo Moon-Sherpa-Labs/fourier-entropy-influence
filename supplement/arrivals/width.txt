@@ -1,0 +1,4 @@
+Unequal pair and central remainder cases 11480
+Both rational absorption checks passed.
+Stopping before either outcome would interrupt a continuing path with probability 20000/20001
+Killed finite grid martingales 55 unequal transitions 2063

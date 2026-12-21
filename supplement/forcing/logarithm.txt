@@ -1,0 +1,11 @@
+m k h beta/(kp), w at cap, kinetic fraction 8 1 2 2.120775 0.547252 0.469659
+m k h beta/(kp), w at cap, kinetic fraction 10 1 2 2.3889754 0.612324 0.400062
+m k h beta/(kp), w at cap, kinetic fraction 12 2 4 1.959099 0.505014 0.504891
+m k h beta/(kp), w at cap, kinetic fraction 16 2 4 2.0771814 0.544058 0.472432
+m k h beta/(kp), w at cap, kinetic fraction 32 2 4 2.0612303 0.573494 0.467872
+m k h beta/(kp), w at cap, kinetic fraction 64 3 9 2.5930004 0.512342 0.538002
+m k h beta/(kp), w at cap, kinetic fraction 100 4 16 2.9453691 0.461244 0.592042
+m k h beta/(kp), w at cap, kinetic fraction 150 5 25 3.3380318 0.435793 0.619614
+m k h beta/(kp), w at cap, kinetic fraction 216 6 36 3.5010131 0.403439 0.654406
+m k h beta/(kp), w at cap, kinetic fraction 320 8 64 3.9069965 0.357085 0.696256
+PASS. Exact eigenvalue bracket width 2^-85. Flux and entropy numerical; full transforms only through 16 sites.

@@ -1,0 +1,7 @@
+range 1 160 representatives 6480
+largest upper Z in units of 2^-74 30648754371287612233429 n 27
+least certified margin per influence, floor in 10^-9 bits 1167000 at n r 30 0
+range 161 1023 representatives 255664
+largest upper Z in units of 2^-74 26740294953003768001796 n 161
+least certified margin per influence, floor in 10^-9 bits 381116 at n r 1023 0
+PASS. One cost at every transition, 262144 strict integer tests, no switch.

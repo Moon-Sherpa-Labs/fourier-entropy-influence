@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "interior/curvature_checks.py", line 81, in <module>
+    total.update(check(f,x,(z%17)/3))
+                 ^^^^^^^^^^^^^^^^^^^
+  File "interior/curvature_checks.py", line 29, in check
+    need(all(b[s] for s in active))
+  File "sampling/common.py", line 10, in need
+    raise AssertionError(msg)
+AssertionError: ()

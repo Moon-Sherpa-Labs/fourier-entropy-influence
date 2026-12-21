@@ -1,0 +1,4 @@
+positive path prefixes with multiplicity 43200 strict degree inequalities 486
+discarded table Walsh numerators [0, 4, 4, 0, 0, -4, 4, 0] positive singleton revivals 0
+corrected table [1, 1, -1, 1, -1, -1, 1, -1] reference degree mass loss at half survival 5/16
+PASS. Exact probabilities and density. Log identities numerical.

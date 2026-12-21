@@ -1,0 +1,12 @@
+n d k mode missing matching extra max_s exact_Poincare
+5 1 0 off 16 0 24 2 True
+6 1 1 common 32 16 32 2 True
+7 1 1 active 64 32 64 2 True
+7 2 0 off 128 0 0 2 True
+7 2 0 active 128 64 0 2 True
+11 2 2 active 2048 256 0 2 False
+12 2 5 common 4096 64 0 2 False
+12 2 1 common 4096 1024 3776 4 False
+15 3 1 active 49152 8192 13824 4 False
+16 4 1 common 131072 16384 0 4 False
+PASS. Full small graphs. Only True rows received an exact spectral certificate.

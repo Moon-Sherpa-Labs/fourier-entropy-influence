@@ -1,0 +1,3 @@
+Subspaces in dimensions 1..4 90 full price tests by ground value {'capped': 63, 'middle': 117, 'small': 90}
+Orbit comparisons 6366 sign nonempty-event comparisons 278
+Additional nonuniform potential tests 12

@@ -1,0 +1,10 @@
+Small signs {'constants': 8, 'even moments': 18846, 'partial projections': 3527, 'subset entropies': 1406, 'moment bounds': 1122}
+switch, main, selector bits, log10(H/I) upper, second norm/I, order-main norm/I 8 3 -0.79259 1.587512 3.287042
+switch, main, selector bits, log10(H/I) upper, second norm/I, order-main norm/I 8 96 -27.37356 1.0 1.0
+switch, main, selector bits, log10(H/I) upper, second norm/I, order-main norm/I 32 6 -2.04099 2.778827 18.949029
+switch, main, selector bits, log10(H/I) upper, second norm/I, order-main norm/I 32 640 -190.91479 1.0 1.0
+switch, main, selector bits, log10(H/I) upper, second norm/I, order-main norm/I 128 12 -4.17215 2.169361 116.379625
+switch, main, selector bits, log10(H/I) upper, second norm/I, order-main norm/I 128 3584 -1077.00137 1.0 1.0
+switch, main, selector bits, log10(H/I) upper, second norm/I, order-main norm/I 512 23 -7.81494 1.015444 496.294809
+switch, main, selector bits, log10(H/I) upper, second norm/I, order-main norm/I 512 18432 -5546.58568 1.0 1.0
+One-bit real linear coefficient 1/4, powers 1/256 1/4096

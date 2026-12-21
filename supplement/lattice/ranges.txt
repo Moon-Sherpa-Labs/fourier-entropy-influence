@@ -1,0 +1,5 @@
+Integer signs through four bits incl. constants 65814
+Ternary (n=3), five values (n=2) 7186 samples 128
+Restriction recurrences tested with selections 15184
+Exact Parseval, directed jumps and clipped energy inner products. Other comparisons numerical.
+Real counterexample to spacing-free 16W claim. z=2^(-13)*x has T+/W=26 ln2 >16.

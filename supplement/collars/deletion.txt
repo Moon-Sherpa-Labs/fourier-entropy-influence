@@ -1,0 +1,7 @@
+Mixed measurements {'splits': 2088, 'negative': 227, 'positive': 1394, 'odd faces (ordered)': 1552, 'sign perturbations': 48}
+Signed correction in bits 0.5
+Signed correction in bits -0.5
+Degree 1 rare parity perturbation, stabilized Q/I 1.0
+Degree 2 rare parity perturbation, stabilized Q/I -10.590355
+Degree 3 rare parity perturbation, stabilized Q/I -14.453807
+Degree 4 rare parity perturbation, stabilized Q/I -16.385532

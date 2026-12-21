@@ -1,0 +1,3 @@
+Bias computations [('diagonals', 921), ('endpoint secants', 1842), ('interior crossings', 1640), ('mixed entries', 992), ('zero at endpoint', 1092)]
+Dictator symmetric increments after division by t^2 agree with 4k ln2 for t=2^-k, k=2,8,24.
+PASS. Rational jets, numerical logs. No critical point or universal maximum certified.

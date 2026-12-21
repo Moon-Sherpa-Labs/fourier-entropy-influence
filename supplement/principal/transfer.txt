@@ -1,0 +1,10 @@
+Real tests modulo global sign on nonzero ternary arrays through k=3, constant, and random samples 3389
+Largest tested loss at unadjusted 2a 0.36781097
+d 1 paired cube to Walsh checks for s=2 and k=32,64,128 0.32581893 0.37846002 0.26723878
+d 3 paired cube to Walsh checks for s=2 and k=32,64,128 0.26066559 0.28709295 0.25451292
+d 6 paired cube to Walsh checks for s=2 and k=32,64,128 0.08542564 0.14551763 0.20320772
+s 1 Gaussian M at d=8,512,32768 and limit, midpoint rule 0.2296523 0.19434468 0.18541004 0.18243508
+s 3 Gaussian M at d=8,512,32768 and limit, midpoint rule 0.57059734 0.48167415 0.42893738 0.40938359
+s 5 Gaussian M at d=8,512,32768 and limit, midpoint rule 40.001506 534.8296 597.40463 564.62905
+s 10 Gaussian M at d=8,512,32768 and limit, midpoint rule 1.7449912e+09 1.5006855e+29 2.8816524e+33 5.4548553e+33
+PASS. Floating checks only. The two successive limits are proved separately.

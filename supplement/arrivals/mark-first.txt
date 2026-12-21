@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "arrivals/mark_checks.py", line 100, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "arrivals/mark_checks.py", line 88, in main
+    rate,n=test(v,h,a,b)
+           ^^^^^^^^^^^^^
+  File "arrivals/mark_checks.py", line 37, in test
+    need(sum(u for u,t in pos)==sum(u for u,t in coords)==1)
+  File "sampling/common.py", line 10, in need
+    raise AssertionError(msg)
+AssertionError: ()

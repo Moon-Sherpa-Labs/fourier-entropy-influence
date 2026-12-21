@@ -1,0 +1,3 @@
+Shift, piecewise dephasing and weighted cost checks: 936
+Rejected pointwise coefficient at k=3, exact 4^8 > 3^9, numerical excess 0.1002370242
+Product point examples, shift laws: 110

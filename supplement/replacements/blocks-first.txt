@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "replacements/blocks_checks.py", line 101, in <module>
+    expand(r,m,U,c)
+  File "replacements/blocks_checks.py", line 55, in expand
+    need(full==sum(Fr(pmf[z],L)*h[z]*par(z) for z in range(m+1)))
+  File "sampling/common.py", line 10, in need
+    raise AssertionError(msg)
+AssertionError: ()

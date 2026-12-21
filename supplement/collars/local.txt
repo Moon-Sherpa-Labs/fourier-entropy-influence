@@ -1,0 +1,3 @@
+Fields {'sign': 278, 'vector': 60, 'real': 56} sections indexed by retained sets 2862 thinning rates 5
+Input logarithm positive, negative 9 63
+Additional near-constant tests 24

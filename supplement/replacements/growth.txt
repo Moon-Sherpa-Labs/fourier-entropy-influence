@@ -1,0 +1,1 @@
+Power norms, extensions, integer rounding {'interior points': 615, 'exterior points': 1782, 'rounded with error': 1556, 'kernels': 8, 'extrapolations': 1188, 'likelihoods': 336, 'separation met': 24, 'scale controls': 16, 'separation rejected': 8}

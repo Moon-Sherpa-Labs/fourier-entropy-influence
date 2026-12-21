@@ -1,0 +1,15 @@
+independently checked (n,k,e) bins 1395 exact ties retained 2
+full direct 0 all 2 interval candidates 0 kept masks agree 0
+full direct 1 all 4 interval candidates 2 kept masks agree 2
+n 1 benchmark ties 2 H/I diagnostic 0.0
+full direct 2 all 16 interval candidates 8 kept masks agree 8
+n 2 benchmark ties 8 H/I diagnostic 2.0
+full direct 3 all 256 interval candidates 16 kept masks agree 20
+n 3 benchmark ties 16 H/I diagnostic 2.9558895823
+full direct 4 all 65536 interval candidates 32 kept masks agree 72
+n 4 benchmark ties 32 H/I diagnostic 3.4024755512
+full direct 5 all 4294967296 interval candidates 64 kept masks agree 2312
+n 5 benchmark ties 64 H/I diagnostic 3.6237403997
+n=6 unpruned minority sets of sizes 1..6 83278000 close 64
+n 6 benchmark ties 128 H/I diagnostic 3.7397640179
+PASS. No discrepancies in kept versus discarded sets or maximizers in the checked ranges.

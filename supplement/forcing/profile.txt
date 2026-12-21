@@ -1,0 +1,16 @@
+exact marker norms and evaluations 100 18396
+profile d=2^j, exponents j=3,5,...,43. Labels concern only displayed preconditions.
+1 1 slow {'copies': [3], 'passes Delta estimate': [5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31, 33, 35, 37, 39, 41, 43]}
+1 1 root {'copies': [3], 'passes Delta estimate': [5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31, 33, 35, 37, 39, 41, 43]}
+1 1 power {'copies': [3], 'passes Delta estimate': [5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31, 33, 35, 37, 39, 41, 43]}
+3 1.5 slow {'copies': [3], 'passes Delta estimate': [5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31, 33, 35, 37, 39, 41, 43]}
+3 1.5 root {'copies': [3], 'passes Delta estimate': [5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31, 33, 35, 37, 39, 41, 43]}
+3 1.5 power {'copies': [3, 5], 'passes Delta estimate': [7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31, 33, 35, 37, 39, 41, 43]}
+8 0.0625 slow {'copies': [3], 'fit': [5, 7], 'Delta>q^2 bound': [9, 11, 13, 15, 17, 19, 21, 23], 'passes Delta estimate': [25, 27, 29, 31, 33, 35, 37, 39, 41, 43]}
+8 0.0625 root {'copies': [3], 'fit': [5], 'Delta>q^2 bound': [7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31, 33, 35, 37, 39], 'passes Delta estimate': [41, 43]}
+8 0.0625 power {'copies': [3], 'Delta>q^2 bound': [5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31, 33, 35, 37, 39, 41, 43]}
+d, ambient and 5d marginal upper factors 256 108.71319 2.123305
+d, ambient and 5d marginal upper factors 65536 19679.189546 1.501403
+d, ambient and 5d marginal upper factors 4294967296 911952339.004221 1.061652
+d, ambient and 5d marginal upper factors 18446744073709551616 2.769599709510148e+18 0.750702
+PASS. No large graphs built. No eigenvalue-window assertion from the tail check.

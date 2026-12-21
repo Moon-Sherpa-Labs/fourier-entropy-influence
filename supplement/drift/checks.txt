@@ -1,0 +1,5 @@
+three realized arrays with positive raw log and actual changes zero, negative, positive
+all signs through n=3 [('cancellations', 3776), ('deletions', 6426), ('favorable_signs', 174), ('ordered_squares', 3764)]
+complete graph signs n=2..5 [('cancellations', 400), ('deletions', 658), ('favorable_signs', 1), ('ordered_squares', 700)]
+clock rate comparisons after dividing by ln 2 100
+PASS. Exact probabilities, favorable decisions and graph counts. Log tests numerical.

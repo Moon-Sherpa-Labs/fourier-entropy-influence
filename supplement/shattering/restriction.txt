@@ -1,0 +1,6 @@
+n 0 nested families 3 sign-selections and omitted singleton failures 4 0
+n 1 nested families 9 sign-selections and omitted singleton failures 16 0
+n 2 nested families 81 sign-selections and omitted singleton failures 256 8
+n 3 nested families 6561 sign-selections and omitted singleton failures 65536 1936
+fractional-selection one-step tests 500
+PASS. Exact compressions, price recursion and edge counts. Entropy and KL comparisons numerical.

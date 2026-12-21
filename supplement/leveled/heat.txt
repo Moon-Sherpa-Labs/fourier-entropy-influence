@@ -1,0 +1,6 @@
+All edge sets through two bits, then examples: [(0, 1), (1, 2), (2, 16), (3, 18), (4, 18), (5, 18)]
+Integer lazy-chain cumulative distance comparisons: 17850
+Numerical heat and conditional entropy graph/time cases: 657 price tests: 4338
+Rejected geometric mean estimate, graph/time cases with excess >1e-10: 76
+Path plus isolated vertex, exact return product excess: 991/8503056
+Numerical smoothing/projection and local estimates: 252

@@ -1,0 +1,6 @@
+Signs through 3 bits including zero bits: 278 constant sensitivity: 30
+All degree completions through original n+3 bits: 1082 positive discarded cost: 666
+Homogeneous witness degree 1 bits 1 atoms 1
+Homogeneous witness degree 2 bits 4 atoms 4
+Homogeneous witness degree 3 bits 10 atoms 16
+Two-copy balanced products, all nonconstant seeds through 3: 270

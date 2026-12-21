@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "grouping/group_checks.py", line 120, in <module>
+    single(w,f,M,c)
+  File "grouping/group_checks.py", line 63, in single
+    eq(D0,0)
+  File "sampling/common.py", line 17, in eq
+    le(b,a,*msg)
+  File "sampling/common.py", line 13, in le
+    need(a <= b+3e-10*(1+abs(a)+abs(b)),a,b,*msg)
+  File "sampling/common.py", line 10, in need
+    raise AssertionError(msg)
+AssertionError: (0, -0.6931471805599453)

@@ -1,0 +1,11 @@
+f (-1, -1, -1, 1, -1, 1, 1, -1) bias 1/3 -1/9 1/81 zero 6 derivative site 0 derivative 3/4
+f (-1, 1, -1, -1, 1, -1, -1, 1) bias 1/3 -1/9 1/81 zero 6 derivative site 0 derivative -3/4
+f (-1, 1, 1, -1, -1, -1, -1, 1) bias 1/3 -1/9 1/81 zero 6 derivative site 0 derivative -3/4
+f (-1, 1, 1, -1, 1, -1, 1, 1) bias 1/3 -1/9 1/81 zero 6 derivative site 0 derivative -3/4
+f (1, -1, -1, 1, -1, 1, -1, -1) bias 1/3 -1/9 1/81 zero 6 derivative site 0 derivative 3/4
+f (1, -1, -1, 1, 1, 1, 1, -1) bias 1/3 -1/9 1/81 zero 6 derivative site 0 derivative 3/4
+f (1, -1, 1, 1, -1, 1, 1, -1) bias 1/3 -1/9 1/81 zero 6 derivative site 0 derivative 3/4
+f (1, 1, 1, -1, 1, -1, -1, 1) bias 1/3 -1/9 1/81 zero 6 derivative site 0 derivative -3/4
+f (1, 1, 1, -1, -1, 1, 1, -1, 1, 1, 1, -1, 1, -1, 1, 1) bias 1/3 -1/9 1/81 -1/6561 zero 10 derivative site 0 derivative -10/27
+f (1, 1, 1, -1, -1, 1, 1, -1, 1, 1, 1, -1, 1, -1, 1, 1) bias 1/3 -1/9 1/81 -1/6561 zero 14 derivative site 0 derivative 3/8
+recorded all 10

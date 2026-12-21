@@ -1,0 +1,11 @@
+Review test. E[1_{L>0}/L] actual 2/3 claimed lower bound 4/3 claimed value 2/3
+Exact binomial comparisons including q=0 and q=1e-10 215
+Scalar Lipschitz and subadditivity comparisons 10000
+Two-moment exterior integrations on real tables 120 parity tests 15
+Finite sharpness parameters: d, unsaturated fraction times d, lower Z(b1)/d, upper root Z(g)/d after normalizing inside root
+16 1 0.0137849 1.13736
+256 1 0.022075 0.454382
+65536 1 0.0273186 0.0933974
+4294967296 1 0.0287966 0.00554004
+18446744073709551616 1 0.0288809 2.15794e-05
+PASS. Three-point exterior law tests the inequalities using moments, not the continuous identity.

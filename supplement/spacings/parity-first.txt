@@ -1,0 +1,11 @@
+Direct cap checks {'site bounds': 852, 'zero top': 83, 'truncated comparisons': 4032, 'signs': 288, 'entropy bounds': 183}
+Switched input tables {'rare vertices': 1280, 'ordinary vertices': 14080, 'switched signs': 8, 'site bounds': 88, 'entropy bounds': 8, 'normalized bounds': 8, 'truncated comparisons': 112, 'signs': 8}
+Traceback (most recent call last):
+  File "spacings/parity_checks.py", line 110, in <module>
+    for r in [16,64,256,1024,4096]:flat(r)
+                                   ^^^^^^^
+  File "spacings/parity_checks.py", line 89, in flat
+    need(I<=L)
+  File "sampling/common.py", line 10, in need
+    raise AssertionError(msg)
+AssertionError: ()

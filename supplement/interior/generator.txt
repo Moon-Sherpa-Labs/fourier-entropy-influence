@@ -1,0 +1,5 @@
+Counts [('empty j side', 336), ('four nonzero', 5086), ('nonzero second summand', 188), ('ordered pairs', 1984), ('tables', 304), ('zero i side', 198)]
+Dictator at 1/2. Actual L D 0 incorrect W formula -3/8 corrected P formula 0
+Two-bit example at 0 lambda -1 logarithmic remainder per d^2 -8
+Two-bit example at 2/3 lambda -1/17 logarithmic remainder per d^2 2.4276724
+PASS. Rational second jets and ratio tests, numerical entropy and divergence.

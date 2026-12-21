@@ -1,0 +1,6 @@
+Product cubes with biased or fair coordinates, laws 192 selections 960
+Rotated bases, laws 32 selections 160
+Reversed interpolation at p=1/8, L=2: norm squared 0.581312118 < proposed 0.661437828
+Price 2, L=2, g=1+X/20. Norm premise violated by 0.0000860564
+Same invalid price. Transfer excess per selected mass 0.0001719622
+PASS. All transfer, norm, dual and failure checks here are numerical.

@@ -1,0 +1,5 @@
+Boundary paths by number of inclusion-minimal active sets [(1, 41), (2, 61), (3, 11), (4, 1), (5, 1)]
+Largest |G-leading| and |I-leading| relative to leading I combined at 1/100, 1e-6 and 1e-11
+0.076973 2.6245e-05 4.9271e-10
+Independent rational bias and adjacency comparisons including endpoints 912
+PASS. Exact masses, energies and mixed derivatives. Numerical logarithms and finite paths only.

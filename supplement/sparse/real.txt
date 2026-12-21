@@ -1,0 +1,7 @@
+signed rows 556 coordinate derivatives 1608 summed rates above unshifted information 240
+one-exception square, q=1/4, signed and unsigned rates 0.464308596 0.402359478
+numerical integral on [0,32] 0.0000000 entropy 0.0000000
+numerical integral on [0,32] 1.3862949 entropy 1.3862944
+numerical integral on [0,32] 1.5366513 entropy 1.5366499
+numerical integral on [0,32] 1.5366510 entropy 1.5366499
+PASS. Exact normalizations and modulus energies. Numerical derivatives, entropies and integrals.

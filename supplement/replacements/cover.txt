@@ -1,0 +1,3 @@
+path mesh 3/2 dual sum 31/20 exact integral cover 25/16
+Members by dimension (1, 3, 10, 41, 282)
+Cover and rounding checks {'dual constraints': 25068, 'one-site optima': 41, 'product witnesses': 120, 'point witnesses': 2, 'target families': 273, 'nonzero adjustments': 13158, 'tables rounded': 3720}

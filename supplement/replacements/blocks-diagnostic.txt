@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "<string>", line 101, in <module>
+  File "<string>", line 55, in expand
+  File "sampling/common.py", line 10, in need
+    raise AssertionError(msg)
+AssertionError: (2, 2, [1], [9, 6, 1], [Fraction(1, 1), Fraction(-1, 1), Fraction(1, 1)], Fraction(1, 1), [1, -1, -1])

@@ -1,0 +1,9 @@
+q, d, log2(a), log2 squared error upper, log2 influence ratio lower
+1 8 2 0 -2.635340
+4 32 8 -3 0.364660
+8 64 16 -7 4.364660
+16 128 32 -15 12.364660
+32 256 64 -31 28.364660
+64 512 128 -63 60.364660
+128 1024 256 -127 124.364660
+Threshold influence controls {'threshold cells and endpoints': 11120, 'general cases': 834, '17-bit selector checks': 16, 'binomial ratios': 5148}

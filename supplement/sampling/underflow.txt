@@ -1,0 +1,10 @@
+Initial radial_checks.py, charges(), first failed size m=2047, t=0.
+    le(-log(Fr(a,den)),m*d+log(m+1))
+        ^^^^^^^^^^^^^^
+ValueError: math domain error
+Minimal reproducer
+    from math import log
+    from fractions import Fraction as Fr
+    log(Fr(1, 1 << 2047))
+The exact positive input converts to zero as binary64.
+The replacement log(den)-log(a) never converts that ratio to binary64.

@@ -1,0 +1,72 @@
+[
+  {
+    "n": 0,
+    "filespec": "kept-0.bin.gz",
+    "sha256_uncompressed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "minority_masks": 0,
+    "kept_signs": 0,
+    "discarded_signs": 0,
+    "constants": 2,
+    "total": 2
+  },
+  {
+    "n": 1,
+    "filespec": "kept-1.bin.gz",
+    "sha256_uncompressed": "a12871fee210fb8619291eaea194581cbd2531e4b23759d225f6806923f63222",
+    "minority_masks": 2,
+    "kept_signs": 2,
+    "discarded_signs": 0,
+    "constants": 2,
+    "total": 4
+  },
+  {
+    "n": 2,
+    "filespec": "kept-2.bin.gz",
+    "sha256_uncompressed": "5f6a0e66c731a1d2f570a639ba5887eeae8960d957e3440d4281317fa54c6c91",
+    "minority_masks": 8,
+    "kept_signs": 12,
+    "discarded_signs": 2,
+    "constants": 2,
+    "total": 16
+  },
+  {
+    "n": 3,
+    "filespec": "kept-3.bin.gz",
+    "sha256_uncompressed": "54a3e2cc29792744349ae2d4476c687b954b18d119b98e2b81fb9920b8b84691",
+    "minority_masks": 20,
+    "kept_signs": 40,
+    "discarded_signs": 214,
+    "constants": 2,
+    "total": 256
+  },
+  {
+    "n": 4,
+    "filespec": "kept-4.bin.gz",
+    "sha256_uncompressed": "cfee1f12d1d679abe82184173fc841fedd5fd1567cfaa3d7d9a746aa6e8393ec",
+    "minority_masks": 72,
+    "kept_signs": 144,
+    "discarded_signs": 65390,
+    "constants": 2,
+    "total": 65536
+  },
+  {
+    "n": 5,
+    "filespec": "kept-5.bin.gz",
+    "sha256_uncompressed": "8c20acb0a10a24f5a3f2819c0ea9c0422700091e02c8d33bec9e1eb82d2d4424",
+    "minority_masks": 2312,
+    "kept_signs": 4624,
+    "discarded_signs": 4294962670,
+    "constants": 2,
+    "total": 4294967296
+  },
+  {
+    "n": 6,
+    "filespec": "kept-6.bin.gz",
+    "sha256_uncompressed": "fb91b8725644fe8254ee8cd20b8cc894e7964347d805b70cdc09efbedcf8da8d",
+    "minority_masks": 1316568,
+    "kept_signs": 2633124,
+    "discarded_signs": 18446744073706918490,
+    "constants": 2,
+    "total": 18446744073709551616
+  }
+]

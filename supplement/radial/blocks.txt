@@ -1,0 +1,6 @@
+Nonempty-label law normalized in integers for m=1..200. All destination maps m=1..7.
+Every sign and coordinate partition through n=3 1316
+Additional block profiles and single edits 160 orthogonality exact, entropy and costs numerical.
+Jensen counterexample v=1, I=5/2, probabilities at degrees 2,4 are 3/4,1/4.
+Address labels for r=2..7, row-pair counts 56 full transform r=2 on 12 bits
+r>=16 numerical premises at 16 and inductive ratios exact

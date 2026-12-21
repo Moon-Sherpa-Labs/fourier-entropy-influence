@@ -1,0 +1,22 @@
+exact kernel cases 8192
+max projection squared and sign correlation by cap [Fraction(0, 1), Fraction(1, 4), Fraction(3, 4), Fraction(1, 1)] [Fraction(0, 1), Fraction(1, 2), Fraction(3, 4), Fraction(1, 1)]
+max projection squared and sign correlation by cap [Fraction(0, 1), Fraction(0, 1), Fraction(1, 4), Fraction(1, 1)] [Fraction(0, 1), Fraction(0, 1), Fraction(1, 2), Fraction(1, 1)]
+exponent, log upper for Delta divided by sqrt(d), log correlation bound / log d, sufficient Delta and correlation tests
+6 rejected preliminary parameters
+8 rejected preliminary parameters
+10 rejected preliminary parameters
+12 rejected preliminary parameters
+14 rejected preliminary parameters
+16 rejected preliminary parameters
+18 rejected preliminary parameters
+20 rejected preliminary parameters
+22 rejected preliminary parameters
+24 rejected preliminary parameters
+26 rejected preliminary parameters
+28 rejected preliminary parameters
+32 rejected preliminary parameters
+40 rejected preliminary parameters
+48 rejected preliminary parameters
+56 rejected preliminary parameters
+64 rejected preliminary parameters
+PASS. Formula tests do not construct the large ambient graphs.

@@ -1,0 +1,2 @@
+All signs through three bits 278 admissible caps 416 width at most one 76
+Tolerance 4/d endpoint sign and parity lifts d=3..9, degree d+1.

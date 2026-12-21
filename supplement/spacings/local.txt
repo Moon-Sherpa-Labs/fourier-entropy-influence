@@ -1,0 +1,1 @@
+Both schedules and every permutation for each sign {'sign cases': 290, 'trees': 3724, 'block outcomes': 36986, 'stops': 12474, 'zero suffix': 12894, 'short': 2004}

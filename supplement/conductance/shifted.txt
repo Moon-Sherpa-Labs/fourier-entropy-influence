@@ -1,0 +1,11 @@
+Numerical shifted projection check at three shifts: 180 plane tests and 2232 Walsh entries.
+Gaussian radius by Simpson quadrature. Includes empty label in the scalar tests.
+saddle angle 2.4713331483 radians
+beta, factor at saddle angle, largest factor on angular grid
+0.010000000 1.306396733 1.461099276
+0.100000000 1.292500344 1.318675284
+0.200000000 1.285708331 1.287056228
+0.237722662 1.285192721 1.285181618
+0.250000000 1.285245781 1.285356082
+0.500000000 1.306488545 1.343284105
+1.000000000 1.433863726 1.648721269

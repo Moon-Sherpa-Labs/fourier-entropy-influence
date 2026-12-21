@@ -1,0 +1,4 @@
+n=4 indicator of weights <=1, epsilon=1/100
+rho 83521/78125 >20/19. Exact lower bound for excess: 1/160000
+left 0.00389249548247 right without correction 0.00370350007392 difference 0.000188995408552
+EXPECTED FAILURE without correction. PASS with the correction.

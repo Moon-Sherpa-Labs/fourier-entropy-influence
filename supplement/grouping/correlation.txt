@@ -1,0 +1,6 @@
+Sign pairs and moments {'ordered pairs': 65808, 'no positive gamma': 236460, 'orthogonal': 18024, 'exact derivative inequalities': 247504, 'correlation inequalities': 99448, 'positive gamma windows': 49724, 'cancellations in window': 20416}
+Formula alone on hypothetical scales. No such signs constructed.
+R, k/D, log moment lower / D, log(norm/D) lower / R 20 0.6 3.429333 0.210237
+R, k/D, log moment lower / D, log(norm/D) lower / R 50 0.24 3.332446 0.229162
+R, k/D, log moment lower / D, log(norm/D) lower / R 100 0.12 3.300027 0.2438
+R, k/D, log moment lower / D, log(norm/D) lower / R 300 0.04 3.278404 0.259137

@@ -1,0 +1,7 @@
+Full n=11, degree 4 w and x labels 8 32 vector comparisons 240 entries 491520
+Numerical mean b prime at 0,T/96,T/2,T 4.375 4.32149798 2.135866 0.68471407
+r, R, total omitted dimensions over all j 2 5 16
+r, R, total omitted dimensions over all j 2 48 0
+r, R, total omitted dimensions over all j 4 5 432
+r, R, total omitted dimensions over all j 4 48 0
+Scalar estimates for even r=2..32, padding and coefficient at 505 pairs d,t

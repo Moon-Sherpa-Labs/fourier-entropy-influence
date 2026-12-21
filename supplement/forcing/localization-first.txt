@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "forcing/localization_checks.py", line 52, in <module>
+    a,b=terms(v,n,B,beta)
+        ^^^^^^^^^^^^^^^^^
+  File "forcing/localization_checks.py", line 18, in terms
+    eq(norm(diff(L,R)),0)
+  File "sampling/common.py", line 16, in eq
+    le(a,b,*msg)
+  File "sampling/common.py", line 13, in le
+    need(a <= b+3e-10*(1+abs(a)+abs(b)),a,b,*msg)
+  File "sampling/common.py", line 10, in need
+    raise AssertionError(msg)
+AssertionError: (1.0823922002923942, 0)

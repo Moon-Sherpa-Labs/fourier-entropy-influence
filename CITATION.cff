@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Please cite the Zenodo preprint and supplement when using these proofs or programs."
+type: software
+repository-code: "https://github.com/Moon-Sherpa-Labs/fourier-entropy-influence"
+title: "Fourier entropy and influence on the Boolean cube"
+authors:
+  - family-names: "Archuleta"
+    given-names: "Austin"
+    affiliation: "Moon Sherpa Labs"
+    orcid: "https://orcid.org/0009-0000-5698-7113"
+version: "1.0"
+date-released: "2026-12-21"
+doi: "10.5281/zenodo.25505739"
+url: "https://doi.org/10.5281/zenodo.25505739"
+preferred-citation:
+  type: generic
+  title: "Fourier entropy and influence on the Boolean cube"
+  authors:
+    - family-names: "Archuleta"
+      given-names: "Austin"
+      affiliation: "Moon Sherpa Labs"
+      orcid: "https://orcid.org/0009-0000-5698-7113"
+  publisher:
+    name: "Zenodo"
+  year: 2026
+  version: "1.0"
+  doi: "10.5281/zenodo.25505739"
+  url: "https://doi.org/10.5281/zenodo.25505739"

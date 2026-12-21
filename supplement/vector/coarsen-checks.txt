@@ -1,0 +1,6 @@
+2 vertices 2 partitions, counts by number of cells {1: 1, 2: 1}
+4 vertices 15 partitions, counts by number of cells {1: 1, 2: 7, 3: 6, 4: 1}
+8 vertices 4140 partitions, counts by number of cells {1: 1, 2: 127, 3: 966, 4: 1701, 5: 1050, 6: 266, 7: 28, 8: 1}
+PASS. Strict improvement verified by integer powers through eight vertices.
+100 larger samples. The two moments and empty-label gap use exact integer arithmetic.
+Entropy gain including the explicit correction is a floating-point comparison.

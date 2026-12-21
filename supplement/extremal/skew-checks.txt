@@ -1,0 +1,15 @@
+m 2 direct entries 128 complete Walsh pair matched
+m 4 direct entries 2048 complete Walsh pair matched
+m 6 direct entries 32768 complete Walsh pair matched
+m 8 direct entries 524288 complete Walsh pair matched
+m 2 entropy loss / sqrt(mu) -0.868235621
+m 4 entropy loss / sqrt(mu) 0.358033328
+m 6 entropy loss / sqrt(mu) 0.889322382
+m 8 entropy loss / sqrt(mu) 1.090317978
+m 12 entropy loss / sqrt(mu) 1.179633305
+m 16 entropy loss / sqrt(mu) 1.187970659
+m 24 entropy loss / sqrt(mu) 1.188717511
+m 32 entropy loss / sqrt(mu) 1.188721853
+m 48 entropy loss / sqrt(mu) 1.188721876
+limit 1.188721876
+PASS. Walsh integers. Entropy signs by integer powers for m=2,4. Decimal estimates only otherwise.

@@ -1,0 +1,8 @@
+Cases {'sign': 278, 'sample': 36, 'program': 120, 'tribes': 6, 'point': 6} max residual counts {'sign': 4, 'sample': 58, 'program': 6, 'tribes': 3, 'point': 2}
+History/site pairs 29900 positive 15612
+Majority n, nonempty width/I lower bound from pairs 65 0.037158
+Majority n, nonempty width/I lower bound from pairs 129 0.057863
+Majority n, nonempty width/I lower bound from pairs 257 0.077179
+Majority n, nonempty width/I lower bound from pairs 513 0.11106
+Majority n, nonempty width/I lower bound from pairs 1025 0.154816
+Majority empty and pair count sites 511 170

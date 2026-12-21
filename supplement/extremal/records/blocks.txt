@@ -1,0 +1,9 @@
+3-bit signs times subspaces 4096 affine systems 2512 partition checks 1280 affine covers 464 strict local savings 312
+point n 1 coverage / I 1
+point n 2 coverage / I 3/4
+point n 3 coverage / I 7/12
+point n 4 coverage / I 15/32
+point n 5 coverage / I 31/80
+point n 6 coverage / I 21/64
+bilinear equalities through 10 input bits
+PASS. Integer projections, graph checks and exact coverage. Entropy comparisons are numerical diagnostics.

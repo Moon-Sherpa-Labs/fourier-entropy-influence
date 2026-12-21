@@ -1,0 +1,7 @@
+grid square slack 2899559/555206400 gain minus subtrahend > 87/500
+actual count 262144, floor-only 261632. Rejected reported 262656.
+n=27 lower normalizer, floor in millionths 1621948
+reproduced negative shift for 1/2
+false margin test rejected at n=1, Q=100, P=2, V=Z=i=v=1.
+overlapping independent log enclosures 5120
+PASS. Exact endpoint and counterexample arithmetic. No model output executed.

@@ -1,0 +1,10 @@
+Cases {'sign': 278, 'sample': 36, 'program': 120, 'tribes': 6, 'point': 6} max residual counts {'sign': 4, 'sample': 58, 'program': 6, 'tribes': 3, 'point': 2}
+History/site pairs 29900 positive 15612
+Traceback (most recent call last):
+  File "arrivals/prefix_checks.py", line 163, in <module>
+    majority()
+  File "arrivals/prefix_checks.py", line 142, in majority
+    need(wht(f)[7]*Fr(1,1<<n)==-mass/(2*k-1))
+  File "sampling/common.py", line 10, in need
+    raise AssertionError(msg)
+AssertionError: ()

@@ -1,0 +1,80 @@
+(-1, -1, -1, 1) 1 (Fraction(0, 1),) 20/267 40/489 -100/14507 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(-1, -1, -1, 1) 2 (Fraction(-1, 2), Fraction(-1, 2)) 30805/1677027 25/1304 -1755955/2186843208 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(-1, -1, -1, 1) 3 (Fraction(-1, 2), Fraction(-1, 2), Fraction(-1, 2)) 588295/126204492 105/20864 -244321195/658282630272 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(-1, -1, -1, 1) 4 (Fraction(1, 3), Fraction(-1, 9), Fraction(1, 81), Fraction(-1, 6561)) 360703926872651853977600/16443940020919214300593227 2284751424204800/100680763594283361 -262257312003976839264205736704000/346142414430188111371518074030588163 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(-1, -1, -1, 1) 4 (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)) 30805/1677027 25/1304 -1755955/2186843208 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(-1, -1, -1, 1) 4 (Fraction(-1, 2), Fraction(-1, 2), Fraction(-1, 2), Fraction(-1, 2)) 9816655/8396193072 425/333824 -18209188555/175178172254208 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(-1, -1, 1, -1) 1 (Fraction(0, 1),) 40/339 40/249 -400/9379 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(-1, -1, 1, -1) 1 (Fraction(-1, 2),) 15320/160347 10/83 -331910/13308801 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(-1, -1, 1, -1) 2 (Fraction(1, 3), Fraction(-1, 9)) 7970560/75139011 24320/181521 -42284080640/1515478712859 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(-1, -1, 1, -1) 2 (Fraction(0, 1), Fraction(0, 1)) 15320/160347 10/83 -331910/13308801 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(-1, -1, 1, -1) 2 (Fraction(-1, 2), Fraction(-1, 2)) 127370/4480563 25/664 -27440395/2975093832 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(-1, -1, 1, -1) 3 (Fraction(1, 3), Fraction(-1, 9), Fraction(1, 81)) 4057517807360/63585142531731 97560320/1190959281 -1880724776602365440/103878347917521085659 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(-1, -1, 1, -1) 3 (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)) 51140/941403 35/498 -831265/52090966 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(-1, -1, 1, -1) 3 (Fraction(-1, 2), Fraction(-1, 2), Fraction(-1, 2)) 1185565/162145734 105/10624 -2214929755/861318139008 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(-1, -1, 1, -1) 4 (Fraction(1, 3), Fraction(-1, 9), Fraction(1, 81), Fraction(-1, 6561)) 751377065302293537075200/22217424529038903319437459 2284751424204800/51266891891567601 -2559189816665815705852432428032000/238140431484983423265111745455962811 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(-1, -1, 1, -1) 4 (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)) 127370/4480563 25/664 -27440395/2975093832 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(-1, -1, 1, -1) 4 (Fraction(-1, 2), Fraction(-1, 2), Fraction(-1, 2), Fraction(-1, 2)) 19669885/10691400984 425/169984 -150034960795/227170888108032 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(-1, 1, -1, -1) 1 (Fraction(0, 1),) 40/561 40/489 -320/30481 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(-1, 1, -1, -1) 2 (Fraction(-1, 2), Fraction(-1, 2)) 7190/410091 25/1304 -876515/534758664 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(-1, 1, -1, -1) 3 (Fraction(1, 3), Fraction(-1, 9), Fraction(1, 81)) 327186822400/8040331667763 97560320/2338871841 -26295315165245440/25796029259302398027 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(-1, 1, -1, -1) 3 (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)) 46540/1357059 35/978 -220105/147467078 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(-1, 1, -1, -1) 3 (Fraction(-1, 2), Fraction(-1, 2), Fraction(-1, 2)) 1174475/264535062 105/20864 -1635967555/2759629766784 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(-1, 1, -1, -1) 4 (Fraction(1, 3), Fraction(-1, 9), Fraction(1, 81), Fraction(-1, 6561)) 714233006640838664499200/34090959189033454508054001 2284751424204800/100680763594283361 -1250236634778816962329519478374400/717609460319194884802578095816572569 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(-1, 1, -1, -1) 4 (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)) 7190/410091 25/1304 -876515/534758664 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(-1, 1, -1, -1) 4 (Fraction(-1, 2), Fraction(-1, 2), Fraction(-1, 2), Fraction(-1, 2)) 104945/94284168 425/333824 -629701465/3934289762304 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(-1, 1, 1, 1) 1 (Fraction(0, 1),) 40/393 40/249 -640/10873 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(-1, 1, 1, 1) 1 (Fraction(-1, 2),) 10/537 10/83 -4540/44571 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(-1, 1, 1, 1) 2 (Fraction(1, 3), Fraction(-1, 9)) 10240/369393 24320/181521 -2374954240/22350862251 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(-1, 1, 1, 1) 2 (Fraction(0, 1), Fraction(0, 1)) 10/537 10/83 -4540/44571 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(-1, 1, 1, 1) 2 (Fraction(-1, 2), Fraction(-1, 2)) 5/5412 25/664 -32995/898392 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(-1, 1, 1, 1) 3 (Fraction(1, 3), Fraction(-1, 9), Fraction(1, 81)) 17213440/2908318353 97560320/1190959281 -87745321018205440/1154562911535994731 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(-1, 1, 1, 1) 3 (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)) 5/1254 35/498 -1150/17347 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(-1, 1, 1, 1) 3 (Fraction(-1, 2), Fraction(-1, 2), Fraction(-1, 2)) 5/91596 105/10624 -2391115/243278976 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(-1, 1, 1, 1) 4 (Fraction(1, 3), Fraction(-1, 9), Fraction(1, 81), Fraction(-1, 6561)) 185189072896000/137201410387605201 2284751424204800/51266891891567601 -101325683202109786664212308889600/2344629957903985301264580063564267 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(-1, 1, 1, 1) 4 (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)) 5/5412 25/664 -32995/898392 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(-1, 1, 1, 1) 4 (Fraction(-1, 2), Fraction(-1, 2), Fraction(-1, 2), Fraction(-1, 2)) 5/1486092 425/169984 -157684795/63152965632 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(1, -1, -1, -1) 1 (Fraction(0, 1),) 40/393 40/249 -640/10873 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(1, -1, -1, -1) 1 (Fraction(-1, 2),) 13880/164667 10/83 -494630/13667361 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(1, -1, -1, -1) 2 (Fraction(1, 3), Fraction(-1, 9)) 6967040/74205081 24320/181521 -60000389120/1496642278689 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(1, -1, -1, -1) 2 (Fraction(0, 1), Fraction(0, 1)) 13880/164667 10/83 -494630/13667361 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(1, -1, -1, -1) 2 (Fraction(-1, 2), Fraction(-1, 2)) 125390/5088171 25/664 -43945315/3378545544 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(1, -1, -1, -1) 3 (Fraction(1, 3), Fraction(-1, 9), Fraction(1, 81)) 3876811114240/69521138456841 97560320/1190959281 -2970343398389073920/113575919164418116449 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(1, -1, -1, -1) 3 (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)) 49340/1041843 35/498 -1321465/57648646 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(1, -1, -1, -1) 3 (Fraction(-1, 2), Fraction(-1, 2), Fraction(-1, 2)) 1181335/187082934 105/10624 -3546602515/993784545408 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(1, -1, -1, -1) 4 (Fraction(1, 3), Fraction(-1, 9), Fraction(1, 81), Fraction(-1, 6561)) 737027371093363450163200/25112283879491840555083593 2284751424204800/51266891891567601 -4095829139543760978417508789452800/269169367980487437655640971327589697 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(1, -1, -1, -1) 4 (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)) 125390/5088171 25/664 -43945315/3378545544 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(1, -1, -1, -1) 4 (Fraction(-1, 2), Fraction(-1, 2), Fraction(-1, 2), Fraction(-1, 2)) 19652695/12380025048 425/169984 -240108367315/263050772219904 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(1, -1, 1, 1) 1 (Fraction(0, 1),) 40/561 40/489 -320/30481 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(1, -1, 1, 1) 1 (Fraction(-1, 2),) 10/633 10/163 -4700/103179 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(1, -1, 1, 1) 2 (Fraction(1, 3), Fraction(-1, 9)) 10240/450417 24320/356481 -2434592000/53521700859 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(1, -1, 1, 1) 2 (Fraction(0, 1), Fraction(0, 1)) 10/633 10/163 -4700/103179 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(1, -1, 1, 1) 2 (Fraction(-1, 2), Fraction(-1, 2)) 5/5622 25/1304 -67015/3665544 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(1, -1, 1, 1) 3 (Fraction(1, 3), Fraction(-1, 9), Fraction(1, 81)) 17213440/3197551377 97560320/2338871841 -90564701817939200/2492887625272025019 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(1, -1, 1, 1) 3 (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)) 5/1356 35/978 -2365/73676 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(1, -1, 1, 1) 3 (Fraction(-1, 2), Fraction(-1, 2), Fraction(-1, 2)) 5/92454 105/20864 -4801675/964480128 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(1, -1, 1, 1) 4 (Fraction(1, 3), Fraction(-1, 9), Fraction(1, 81), Fraction(-1, 6561)) 185189072896000/143648022842302161 2284751424204800/100680763594283361 -103185015834888940184007287705600/4820864209524013353918981405547707 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(1, -1, 1, 1) 4 (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)) 5/5622 25/1304 -67015/3665544 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(1, -1, 1, 1) 4 (Fraction(-1, 2), Fraction(-1, 2), Fraction(-1, 2), Fraction(-1, 2)) 5/1489542 425/333824 -315693115/248622434304 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(1, 1, -1, 1) 1 (Fraction(0, 1),) 40/339 40/249 -400/9379 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(1, 1, -1, 1) 1 (Fraction(-1, 2),) 20/993 10/83 -8270/82419 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(1, 1, -1, 1) 2 (Fraction(1, 3), Fraction(-1, 9)) 10240/336561 24320/181521 -2108796160/20364296427 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(1, 1, -1, 1) 2 (Fraction(0, 1), Fraction(0, 1)) 20/993 10/83 -8270/82419 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(1, 1, -1, 1) 2 (Fraction(-1, 2), Fraction(-1, 2)) 20/21243 25/664 -517795/14105352 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(1, 1, -1, 1) 3 (Fraction(1, 3), Fraction(-1, 9), Fraction(1, 81)) 17213440/2776611921 97560320/1190959281 -83462213800879360/1102277245683396267 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(1, 1, -1, 1) 3 (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)) 20/4827 35/498 -17665/267094 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(1, 1, -1, 1) 3 (Fraction(-1, 2), Fraction(-1, 2), Fraction(-1, 2)) 20/364683 105/10624 -38079235/3874392192 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(1, 1, -1, 1) 4 (Fraction(1, 3), Fraction(-1, 9), Fraction(1, 81), Fraction(-1, 6561)) 185189072896000/134116995964928721 2284751424204800/51266891891567601 -98976643120427148782521754521600/2291920510985269636018196972656107 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(1, 1, -1, 1) 4 (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)) 20/21243 25/664 -517795/14105352 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(1, 1, -1, 1) 4 (Fraction(-1, 2), Fraction(-1, 2), Fraction(-1, 2), Fraction(-1, 2)) 20/5937483 425/169984 -2520030595/1009277110272 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(1, 1, 1, -1) 1 (Fraction(0, 1),) 20/267 40/489 -100/14507 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(1, 1, 1, -1) 1 (Fraction(-1, 2),) 40/2451 10/163 -17990/399513 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(1, 1, 1, -1) 2 (Fraction(1, 3), Fraction(-1, 9)) 10240/434001 24320/356481 -2301512960/51571036827 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(1, 1, 1, -1) 2 (Fraction(0, 1), Fraction(0, 1)) 40/2451 10/163 -17990/399513 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(1, 1, 1, -1) 2 (Fraction(-1, 2), Fraction(-1, 2)) 40/44571 25/1304 -1062115/58120584 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(1, 1, 1, -1) 3 (Fraction(1, 3), Fraction(-1, 9), Fraction(1, 81)) 17213440/3131698161 97560320/2338871841 -88423148209276160/2441546881091461467 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(1, 1, 1, -1) 3 (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)) 40/10659 35/978 -37105/1158278 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(1, 1, 1, -1) 3 (Fraction(-1, 2), Fraction(-1, 2), Fraction(-1, 2)) 40/737931 105/20864 -76648195/15396192384 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(1, 1, 1, -1) 4 (Fraction(1, 3), Fraction(-1, 9), Fraction(1, 81), Fraction(-1, 6561)) 185189072896000/142105815630963921 2284751424204800/100680763594283361 -102010495794047621243162010521600/4769107342971298574189099213872827 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(1, 1, 1, -1) 4 (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)) 40/44571 25/1304 -1062115/58120584 <class 'fractions.Fraction'> <class 'fractions.Fraction'>
+(1, 1, 1, -1) 4 (Fraction(-1, 2), Fraction(-1, 2), Fraction(-1, 2), Fraction(-1, 2)) 40/11909451 425/333824 -5048163715/3975660570624 <class 'fractions.Fraction'> <class 'fractions.Fraction'>

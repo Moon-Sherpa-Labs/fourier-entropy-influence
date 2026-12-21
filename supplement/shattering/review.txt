@@ -1,0 +1,5 @@
+expupper(0)/Q = 1, expupper(Q)/Q in (.367,.368)
+n=3 r=0, v=28, i=48. Replacing ln(7/16) by ln(64) is unsafe.
+degree recurrence checked against direct cut sums 434
+medium range gain at 1024 3723/500 1498/125 1392/125 207/25 upper subtraction 909/125 difference 87/500
+PASS. Incorrect formulas rejected. Rational diagnostics only.

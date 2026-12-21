@@ -1,0 +1,8 @@
+signs and exact degree-incidence comparisons 386 5144
+cross-term tests and local domination comparisons 25921 311052
+parity illustration n, L2, graph norm 2 0.2520086 0.7506719
+parity illustration n, L2, graph norm 4 0.2520086 1.2504033
+parity illustration n, L2, graph norm 8 0.2520086 2.2502241
+parity illustration n, L2, graph norm 12 0.2520086 3.2501551
+parity illustration n, L2, graph norm 16 0.2520086 4.2501186
+PASS. The parity illustration does not impose the graph eigen-equation.

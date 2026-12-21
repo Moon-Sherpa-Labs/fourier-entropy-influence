@@ -1,0 +1,19 @@
+Direct Walsh and oriented flips for both signs. Logarithms numerical.
+  old data labels across all projections 360 full support after one flip 64
+p 2 n 6 positive old labels 16 exact I 3 new exact I 49/16
+  old data labels across all projections 1512 full support after one flip 256
+p 3 n 8 positive old labels 16 exact I 3 new exact I 97/32
+incidence prime 2 Q 2 positions used 4 lines 4 distinct pairs 4
+incidence prime 3 Q 2 positions used 5 lines 4 distinct pairs 4
+incidence prime 5 Q 4 positions used 19 lines 16 distinct pairs 96
+incidence prime 7 Q 4 positions used 25 lines 16 distinct pairs 96
+incidence prime 11 Q 8 positions used 85 lines 64 distinct pairs 1792
+incidence prime 17 Q 16 positions used 271 lines 256 distinct pairs 30720
+incidence prime 31 Q 16 positions used 481 lines 256 distinct pairs 30720
+Larger formal parameter values. Bounds from formulas, no truth tables.
+r; gamma=1 ln(upper fraction inexpensive); lower cost/I; upper cost/I; ln(H/I)
+256 -20.187773 5.545177 12.484447 -170.880719
+1024 -118.181040 6.931472 15.251190 -701.831460
+4096 -536.493699 8.317766 18.022315 -2829.793304
+16384 -2258.264638 9.704061 20.794537 -11345.799564
+PASS. Asymptotic diagnostics rounded, all probability logs natural.

@@ -1,0 +1,9 @@
+Exact slice tests {'comparisons': 550, 'error free': 17, 'out of range': 248, 'overlap': 440, 'positive': 110}
+Binomial comparisons 7056
+K=5 d=10^6 indicative -ln lower bound over sqrt(d)/ln d 8.145888
+K=5 d=10^9 indicative -ln lower bound over sqrt(d)/ln d 2.522604
+K=5 d=10^12 indicative -ln lower bound over sqrt(d)/ln d 2.033518
+K=5 d=10^18 indicative -ln lower bound over sqrt(d)/ln d 2.000091
+K=5 d=10^24 indicative -ln lower bound over sqrt(d)/ln d 2.0
+K=5 d=10^30 indicative -ln lower bound over sqrt(d)/ln d 2.0
+K=5 d=10^36 indicative -ln lower bound over sqrt(d)/ln d 2.0

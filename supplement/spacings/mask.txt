@@ -1,0 +1,1 @@
+Finite mask calculations {'partial transforms': 8042, 'triples': 41601, 'mask normalizations not one': 7877, 'cases': 1002}

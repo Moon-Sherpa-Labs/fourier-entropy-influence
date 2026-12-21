@@ -1,0 +1,10 @@
+ternary n 1 tables 9 support maximizers 9 all moves 8 overlap sources 0 optimal moves 8 negative outside optimum 0
+ternary n 2 tables 81 support maximizers 43 all moves 352 overlap sources 96 optimal moves 144 negative outside optimum 130
+ternary n 3 tables 6561 support maximizers 775 all moves 112832 overlap sources 46752 optimal moves 7036 negative outside optimum 49868
+point n 1 splits 2 signings 6 parity moves 4
+point n 2 splits 16 signings 64 parity moves 32
+point n 3 splits 48 signings 480 parity moves 96
+point n 4 splits 128 signings 16640 parity moves 256
+point n 5 splits 320 signings 640 parity moves 640
+point n 6 splits 768 signings 1536 parity moves 1536
+PASS. Integer powers for ranking signings, numerical diagnostics for the real inequalities.

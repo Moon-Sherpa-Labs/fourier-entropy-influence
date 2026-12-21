@@ -1,0 +1,12 @@
+m r signs resets changed planted equalities 1 2 256 768 2
+m r signs resets changed planted equalities 2 2 19 460 2
+m r signs resets changed planted equalities 3 2 19 2716 2
+m r signs resets changed planted equalities 2 3 19 2122 2
+m r signs resets changed planted equalities 3 3 19 25581 2
+m r signs resets changed planted equalities 4 2 19 14598 2
+r normalized asymptotic coefficient 4 1.0109211
+r normalized asymptotic coefficient 8 1.0006529
+r normalized asymptotic coefficient 16 1.0000025
+r normalized asymptotic coefficient 32 1.0
+r normalized asymptotic coefficient 48 1.0
+PASS. Exact finite signs and reset identities. Last comparison is numerical.

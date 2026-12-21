@@ -1,0 +1,11 @@
+278 signs, 120 other unit fields, 3610 ordered splits including empty sides.
+Exact partial Parseval and edge sums. Numerical entropy and trees, all uniform k-covers.
+One exceptional vertex. n, tree bound / I, actual H / I, lower obstruction.
+1 0.00000000 0.00000000 0.00000000
+2 1.38629436 1.38629436 0.34657359
+3 2.27047219 2.04886653 0.69314718
+4 2.93319992 2.35841634 1.03972077
+8 4.85518953 2.66361392 2.42601513
+16 7.91262272 2.72425654 5.19860385
+32 13.60078961 2.74844532 10.74378130
+64 24.70013995 2.76051702 21.83413619

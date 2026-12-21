@@ -1,0 +1,7 @@
+isolated graphs, zero cases, clips, product tests 115 4 2875 1950
+small ratio cases, max observed integral 4 1.5194678
+unequal cliques eta L 5 24 0.0400461 1.0203765
+unequal cliques eta L 7 27 0.0221336 1.0122161
+unequal cliques eta L 11 38 0.0096082 1.0056591
+unequal cliques eta L 14 42 0.0062408 1.0038661
+PASS. Numerical checks including zero and unequal classes, no uniform limit inferred.

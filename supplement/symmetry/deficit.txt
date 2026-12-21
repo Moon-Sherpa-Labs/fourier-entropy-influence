@@ -1,0 +1,19 @@
+All nonempty sets in dimension 0 1
+All nonempty sets in dimension 1 3
+All nonempty sets in dimension 2 15
+All nonempty sets in dimension 3 255
+All nonempty sets in dimension 4 65535
+Nonempty sets 65809 ordered splits 1050667 largest observed J/G 1.42235043
+24 additional sets in dimensions 5-7, ordered splits 1792
+Odd ternary tables through four bits 6654 including zero in each dimension
+PASS. Counts and transform identities exact. All entropy comparisons use rounded logs.
+Bilinear indicators, two groups of r bits. B, spatial mutual information, mixed information.
+r 1 0.792481 0.251629 0.316689
+r 2 1.741446 0.521928 0.756780
+r 3 2.773684 0.725481 1.278050
+r 4 3.831996 0.852169 1.831268
+r 5 4.886757 0.923182 2.384926
+r 6 5.928268 0.960829 2.926768
+r 7 6.956452 0.980220 3.455497
+r 8 7.974353 0.990060 3.973809
+PASS. Direct bilinear tables at r=1 through 8. Growth uses the analytical family.

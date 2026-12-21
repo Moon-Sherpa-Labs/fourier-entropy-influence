@@ -1,0 +1,8 @@
+0 direct all tables kept 0 hypothetically lost 0 remaining 0
+1 direct all tables kept 2 hypothetically lost 0 remaining 2
+2 direct all tables kept 12 hypothetically lost 4 remaining 8
+3 direct all tables kept 40 hypothetically lost 24 remaining 16
+4 direct all tables kept 144 hypothetically lost 112 remaining 32
+5 saved retained masks and complements kept 4624 hypothetically lost 4400 remaining 224
+6 saved retained masks and complements kept 2633124 hypothetically lost 2632132 remaining 992
+PASS. Counterfactual only. No altered search decisions or large fresh sweep.

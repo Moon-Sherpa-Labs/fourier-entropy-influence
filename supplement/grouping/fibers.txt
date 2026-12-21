@@ -1,0 +1,6 @@
+Separated toy balls {'degree moments': 20480, 'completions': 5120, 'projection equalities': 1152, 'mixed inputs': 24}
+log2 d, r/(d ln d), l/r, ln(delta V) upper, norm factors at p=floor(d/ln d)
+34 6.52614 1.64e-05 -2.25e+07 0.9596923 0.9596923
+50 7.16028 5.57e-08 -8.09e+09 0.9996681 0.9996681
+80 7.89289 1.48e-12 -4.06e+14 1.0 1.0
+144 8.75054 2.98e-22 -3.02e+24 1.0 1.0

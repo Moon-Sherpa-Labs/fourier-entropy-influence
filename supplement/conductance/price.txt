@@ -1,0 +1,13 @@
+Marginal and tail bounds, nonzero dimensions: 468
+n, singleton marginal ratio and optimal vector relaxation
+1 0.000000000 1.124894149
+2 1.386294361 1.590840561
+3 2.249340578 2.249788297
+4 3.014161290 3.014161290
+5 3.740666539 3.740666539
+10 7.237347426 7.237347426
+20 14.169795477 14.169795477
+n=8 r=2 ell=1 masks=22 I=4.000000 P=2.772588722 Q=3.465735903
+n=11 r=3 ell=1 masks=93 I=5.500000 P=4.158883083 Q=4.852030264
+n=12 r=2 ell=3 masks=22 I=4.500000 P=4.158883083 Q=4.852030264
+Square. Halfspace discrepancy 2/16, total variation 3/16, exact matched pair.

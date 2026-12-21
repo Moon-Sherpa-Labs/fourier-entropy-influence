@@ -1,0 +1,12 @@
+Numerical comparisons. Child laws from integer Walsh transforms.
+One-bit residual from omitting H at fractional selection: 0.346573590
+Unchanged fractions fail local test, R_1 at tau=0: 0.034615809. Modified R_1: -0.028316506
+beta 1.05 pair grid nonzero cases by branch [26624, 20514, 3934, 153216]
+beta 1.5 pair grid nonzero cases by branch [28928, 16416, 5728, 153216]
+beta 3.0 pair grid nonzero cases by branch [32528, 12034, 6510, 153216]
+n 0 all binary selection cases 2 nonzero pairs [0, 0, 0, 0]
+n 1 all binary selection cases 8 nonzero pairs [0, 0, 0, 0]
+n 2 all binary selection cases 128 nonzero pairs [112, 16, 0, 0]
+n 3 all binary selection cases 32768 nonzero pairs [91392, 22272, 0, 56832]
+192 sampled signs with fractional selections, all histories through four bits, pairs [4711, 1229, 671, 36602]
+PASS including base, variance, dummy entropy, projection and induction losses.

@@ -1,0 +1,21 @@
+l d bad good sampled_centers adjacent_pairs hypothesis
+6 1 0 64 8 48 True
+6 1 6 7 7 12 False
+6 1 12 0 0 0 False
+10 1 0 1024 8 80 True
+10 1 10 638 8 45 False
+10 1 20 252 8 0 False
+12 1 0 4096 8 96 True
+12 1 12 3302 8 61 False
+12 1 24 2508 8 61 False
+10 2 0 1024 8 80 True
+10 2 9 0 0 0 False
+10 2 18 0 0 0 False
+12 2 0 4096 8 96 True
+12 2 11 13 8 8 False
+12 2 22 0 0 0 False
+first sufficient l in the one-error family 1 30
+first sufficient l in the one-error family 2 67
+first sufficient l in the one-error family 3 135
+first sufficient l in the one-error family 4 240
+PASS. Last family by integer counts, no large cube built.

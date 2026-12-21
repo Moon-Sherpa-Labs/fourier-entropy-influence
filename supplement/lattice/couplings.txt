@@ -1,0 +1,4 @@
+All assignments with 3 colors plus unused, except all unused, through two bits 273
+First incorrect proportional allocation. n, cells, obtained, required: (2, ([0, 1, 2], [3]), '9/10', '3/4')
+All cases incl. samples 433 longest scaling 37 forced deleted edges 0
+Exact Hall and orthogonality checks, numerical scaling, KL and entropy comparisons.

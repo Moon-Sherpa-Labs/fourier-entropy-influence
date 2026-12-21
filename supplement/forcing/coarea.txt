@@ -1,0 +1,8 @@
+triangle tests for the two costs 570
+graphs levels intervals 115 1806 16100
+k levels, error upper, integral lower 2 4 0.707107 0.707107
+k levels, error upper, integral lower 4 16 0.5 1.0
+k levels, error upper, integral lower 8 64 0.353553 1.414214
+k levels, error upper, integral lower 16 256 0.25 2.0
+k levels, error upper, integral lower 32 1024 0.176777 2.828427
+PASS. Numeric inequalities, finite cut constants only. Dyadic spike masses exact.

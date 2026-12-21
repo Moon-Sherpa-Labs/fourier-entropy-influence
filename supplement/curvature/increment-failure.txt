@@ -1,0 +1,13 @@
+n, floor lower and ceil upper of 10^6 times N times change in nats divided by n
+Traceback (most recent call last):
+  File "curvature/increment_checks.py", line 86, in <module>
+    bounds=[test(n) for n in range(16,321,16)]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "curvature/increment_checks.py", line 86, in <listcomp>
+    bounds=[test(n) for n in range(16,321,16)]
+            ^^^^^^^
+  File "curvature/increment_checks.py", line 65, in test
+    need(A[d]==A[n-d] if d else A[d]-A[n-d]==N)
+  File "curvature/independent_cert.py", line 11, in need
+    raise AssertionError(args)
+AssertionError: ()

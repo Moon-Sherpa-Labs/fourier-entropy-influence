@@ -1,0 +1,4 @@
+graphs modes vertices s>2 131 468 373
+min numerical finite ratio to asymptotic bound 1.15543483
+four-bit signs tail pairings exact 65536 327680
+PASS. Graph eigenpairs are numeric. The last pairing signs are integer tests.

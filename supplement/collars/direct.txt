@@ -1,0 +1,9 @@
+k m l, tested, outside cap, descendants examined, starts, distinct ends per test summed 2 3 2 6 16 144 48 72
+k m l, tested, outside cap, descendants examined, starts, distinct ends per test summed 2 4 3 12 10 768 192 384
+k m l, tested, outside cap, descendants examined, starts, distinct ends per test summed 3 4 3 12 10 8424 945 3618
+k m l, tested, outside cap, descendants examined, starts, distinct ends per test summed 3 5 4 22 0 55080 5508 27459
+One-point seed checks k=6..10 with direct transform, k=6..16 with symbolic formula
+Illustrative d=10^10, k, forced s_max/d lower 6 4.9965461
+Illustrative d=10^10, k, forced s_max/d lower 9 7.9944738
+Illustrative d=10^10, k, forced s_max/d lower 14 12.9910199
+Illustrative d=10^10, k, forced s_max/d lower 24 22.9841121

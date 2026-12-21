@@ -1,0 +1,4 @@
+Arbitrary reference comparisons, including zero rows or colors 180
+Four colors with sharp additive prices on product cubes 80
+Fraction of outcome 1 requested by two separate optimizers 1.109421363 and joint 1.000000000
+PASS. Numerical solution of the allocation equations.

@@ -1,0 +1,6 @@
+Finite integration checks {'surprises': 1833, 'exponential constraints': 2664, 'truncated costs': 668, 'occupied pairs': 2813, 'finer quadratures': 38}
+Largest change in individual costs on refinement 1e-14
+Repeated bit dimension, cost, crossing 1 13.862943611 13.862942658
+Repeated bit dimension, cost, crossing 2 13.862943611 13.862943611
+Repeated bit dimension, cost, crossing 4 13.862943611 13.862943611
+Repeated bit dimension, cost, crossing 8 13.862943611 13.862943611

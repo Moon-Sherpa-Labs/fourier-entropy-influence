@@ -1,0 +1,4 @@
+2 [(0, 1), (1, 3), (3, 2)] [(0, 1), (0, 2), (1, 3), (2, 3)]
+unoriented subtraction before and after sorting 2 1
+L residual 1.1443916996305594e-16
+L residual on incorrectly oriented subset 0.5411961001461971

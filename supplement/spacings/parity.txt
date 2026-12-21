@@ -1,0 +1,7 @@
+Direct cap checks {'site bounds': 852, 'zero top': 83, 'truncated comparisons': 4032, 'signs': 288, 'entropy bounds': 183}
+Switched input tables {'rare vertices': 1280, 'ordinary vertices': 14080, 'switched signs': 8, 'site bounds': 88, 'entropy bounds': 8, 'normalized bounds': 8, 'truncated comparisons': 112, 'signs': 8}
+Rejected early example 16 21 753653/32768 22.1807098
+r, m, L/I, log failure upper, log tolerance 64 78 1.10903549 -14.478 -9.419
+r, m, L/I, log failure upper, log tolerance 256 296 1.19091059 -38.507 -18.839
+r, m, L/I, log failure upper, log tolerance 1024 1144 1.23871329 -94.643 -37.677
+r, m, L/I, log failure upper, log tolerance 4096 4460 1.27258218 -225.887 -75.354

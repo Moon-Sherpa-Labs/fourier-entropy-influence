@@ -1,0 +1,1 @@
+Integer overlap and truncated counts {'tables': 6792, 'subunit norms': 6372, 'strict cancellation': 19258, 'exact derivatives': 258153, 'overlap bounds': 108021, 'zero controls': 3, 'integer truncations': 24, 'nonempty exact binomial tails': 2}

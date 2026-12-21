@@ -1,0 +1,5 @@
+Gate tables through arity three with all bias combinations 16658
+Zero-excess cases including signed projections 626
+Disjoint full compositions 391 exact laws and excess, numerical entropy sums.
+Duplicated child under parity, actual D=E=0, disjoint rule predicts D 17/16
+Biased dictator, spectral masses 1/4 3/4 excess zero.

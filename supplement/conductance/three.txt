@@ -1,0 +1,5 @@
+Moment and pairing expansions exactly agree for 15 sorted degree lists.
+Exact rational tangent, quadratic, exponential and normalization bounds passed.
+Numerical grid: 5151 mixtures. Largest log moment minus charge 3.184794108 at (0.43, 0.19, 0.38)
+Original Jensen allowance 2.901387711 too small.
+Exact tensor and power kernels on 180 planar fields. Entropy comparison numerical.

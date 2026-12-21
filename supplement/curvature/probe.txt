@@ -1,0 +1,1 @@
+candidate n r scaled_gain scaled_charge 17 6 126.00814732188657 92.72207065770554

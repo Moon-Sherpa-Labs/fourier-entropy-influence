@@ -1,0 +1,8 @@
+increment test 0.55 0.3 0.0411483292 upper 0.21
+increment test 0.9 0.05 -0.114847957 upper 0.0475
+F(.9) 0.490324888
+actual 7/8 indicator T 0.5425078137
+rejected substitute 0.1732868 actual 0.086643398
+stationary radius 0.192302424058 T 0.339725403 H(q) 1.07354285
+cross entropy checks 807
+identical coefficient fourth moment ratio 2

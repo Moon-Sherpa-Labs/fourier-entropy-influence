@@ -1,0 +1,8 @@
+Restriction checks, Y and largest single price 108 over 36 signs including constants
+Marked law computations with degree and mass checks 144
+copies 1 retained fair price per copy 0.2215736
+copies 2 retained fair price per copy 0.4431472
+copies 8 retained fair price per copy 0.6213838
+copies 32 retained fair price per copy 0.7433546
+copies 96 retained fair price per copy 0.8004858
+PASS. Matched-moment law tests thinning and restriction only. The last example fixes biases to zero.

@@ -1,0 +1,8 @@
+ALL nonzero ternary tables through n=3 including n=0: [2, 8, 80, 6560]
+Additional ternary samples n=4..8: [16, 16, 16, 16, 16]
+Zero children 516 cancelled pair outputs 31754
+Violations of discarded uncentered sign test (linear): 1954
+Three-bit deleted-point weighted term (3/28) ln(7/6) = 0.0165161442672
+Uncorrected weighted erasure FAIL: (3/2)^2 > 2; all corrected tests passed
+Sample maximum E penalty/D, identity, 3 smoothed caps, 2 inverse functions [2.21385743, 0.5824282, 1.27068643, 2.20269656, 1.52541548, 2.16416244]
+PASS. Integer energies and amplitudes, numerical logs and inverse tests.

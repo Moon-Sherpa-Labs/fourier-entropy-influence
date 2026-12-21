@@ -1,0 +1,13 @@
+At d=10000: m for I0=1 is 6314 20w = 18420.680744
+Example seed dimension 1 minimum and maximum product sensitivity 6315, amplitude 1
+Example seed dimension 2 minimum and maximum product sensitivity 6315, amplitude 1
+All half-integral tables on two bits, four layer-cake signs each: 625
+Taper parameter examples: 15 neighbor sensitivity pairs: 7215 one amplitude zero: 366 over cap: 297
+These test the edge estimates only. No uniform finite seed or tail threshold asserted.
+d 36 r 130 common-threshold heavy lower bound 124 zero threshold total at j=0 166
+d 100 r 461 common-threshold heavy lower bound 451 zero threshold total at j=0 561
+d 400 r 2397 common-threshold heavy lower bound 2377 zero threshold total at j=0 2797
+d 1024 r 7098 common-threshold heavy lower bound 7066 zero threshold total at j=0 8122
+d 10000 r 92104 common-threshold heavy lower bound 92004 zero threshold total at j=0 102104
+d 65536 r 726818 common-threshold heavy lower bound 726562 zero threshold total at j=0 792354
+Common-threshold grid values and intervals tested: 1690

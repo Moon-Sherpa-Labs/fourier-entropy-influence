@@ -1,0 +1,6 @@
+n 0 nonconstant signs 0 invalid cap violations 0
+n 1 nonconstant signs 2 invalid cap violations 0
+n 2 nonconstant signs 14 invalid cap violations 0
+n 3 nonconstant signs 254 invalid cap violations 0
+n 4 nonconstant signs 65534 invalid cap violations 10368
+PASS. Exact integer comparisons. Valid cap respected. Every false-cap violation retained.

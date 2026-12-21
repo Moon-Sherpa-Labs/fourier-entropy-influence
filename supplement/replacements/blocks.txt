@@ -1,0 +1,7 @@
+Exact small expansions and finite projections {'positive row frequencies': 2080, 'binomial identities': 4548, 'projections': 1516, 'signs': 643, 'configurations': 8}
+r, lambda, k, N, d, log b, log alias, normalized degree lower / (r lambda)
+128 64 8192 1688 16 -2825.9 -136 rejected, insufficient separation
+4096 64 262144 31516 71 -97754 -18432 rejected, insufficient separation
+1048576 64 67108864 4840881 880 -2.7191e+07 -5.7737e+07 1.530411
+1099511627776 64 70368744177664 2538015956467 637246 -3.0968e+13 -4.3791e+16 1032.320245
+1208925819614629174706176 64 77371252455336267181195264 1395289027808520703049728 472489411997 -3.5884e+25 -3.57e+34 729973107.366394

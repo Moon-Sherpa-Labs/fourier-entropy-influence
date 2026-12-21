@@ -1,0 +1,9 @@
+General budgets {'derivatives': 668, 'weighted observations': 47076, 'normalizations': 2004}
+Switched signs {'labels': 35328, 'switch masses': 1408}
+m, lower estimate for reference hits/I, lower and upper estimates for R_sqrt(m)/I
+8 0.016914 0.0 0.348305
+32 1.978137 0.0 0.346591
+64 28.743953 0.0 0.346576
+256 127.999996 0.0 0.346574
+1024 512.0 0.117103 0.346574
+4096 2048.0 0.243177 0.346574

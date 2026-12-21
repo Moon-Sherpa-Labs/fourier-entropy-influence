@@ -1,0 +1,7 @@
+Integer switches match original ledger and saved decimal decisions for all 1023 n.
+Repeated-squaring enclosure checks by direct integer powers 4800
+Rejected bounds: n=3 r=1 gives S=24, erroneous candidate 48, WB=18.
+n r 1 0 u v W B S 1 1 1 1 1 V/I 1
+n r 3 1 u v W B S 4 4 6 3 24 V/I 2/3
+Integer cross-cut totals and both inequalities 266241 including direct pair sums 72
+PASS. Comparison against the saved decimal output.

@@ -1,0 +1,12 @@
+n 0 tables 2 bad-edge errors 0 strict entropy and angular tests 0
+n 1 tables 4 bad-edge errors 0 strict entropy and angular tests 2
+Q2 point: no internal edge, I 1 angular multiplier 9/8
+n 2 tables 16 bad-edge errors 4 strict entropy and angular tests 14
+Q3 A={000,001}: k e b 2 1 4 flip counts [0, 4, 4] Walsh numerators [4, 0, -4, 0, -4, 0, -4, 0]
+I 1 wrong I 9/8 I(partition) 1/2 I1 3/4 J 2/3
+angular multiplier 9/8 with incorrect J it would be 1
+n 3 tables 256 bad-edge errors 188 strict entropy and angular tests 254
+Q3 checked against both direct streams, observed bins and minority masks: 11 bins
+Q3 kept 40 including 24 adjacent-pair signs, discarded 214, constants 2. All 256 checked.
+n 4 tables 65536 bad-edge errors 64052 strict entropy and angular tests 65534
+PASS. Direct enumeration. Both occurrences of 9/8 separated by exact arithmetic.

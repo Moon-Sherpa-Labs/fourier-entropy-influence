@@ -1,0 +1,2 @@
+d=2 heavy component sizes [8, 8] both exact tests T/d = ln 2, I = 2
+Cutoff and comparison diagnostics {'one-vertex tables': 20, 'majority and parity': 14, 'zero vertices': 43704, 'sensitivity pairs': 84132, 'zero crossings': 26289, 'tail certified numerically': 53, 'parameter rows': 72, 'tail not certified': 19}

@@ -1,0 +1,4 @@
+Reproduced zero denominator. Rejected log bound and .75 exponent on second range.
+Upper bounds in units of 10^-7 3116432 8860 12566523 153408 1 sum 15845224
+Core endpoints 3723/500 1498/125 1392/125 207/25 net strict lower bound 87/500
+Conservative threshold constant, 36*(2 sqrt(3))^3 < 1728 < (8/3)^8.

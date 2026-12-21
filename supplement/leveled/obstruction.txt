@@ -1,0 +1,6 @@
+Connected sheet pairs at d 2 : 2 Rayleigh 1
+Connected sheet pairs at d 3 : 4 Rayleigh 1/16
+Address r 1 support 4 zero eigenmass 1/2
+Address r 2 support 16 zero eigenmass 1/4
+Composed row t=2. Selected degree 7 labels 81 each squared coefficient 1/262144
+Central coefficient and dimension checks through t=80

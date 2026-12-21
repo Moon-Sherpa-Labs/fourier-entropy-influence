@@ -1,0 +1,12 @@
+Exact small expansions and finite projections {'positive row frequencies': 2080, 'binomial identities': 4548, 'projections': 1516, 'signs': 643, 'configurations': 8}
+r, lambda, k, N, d, log b, log alias, normalized degree lower / (r lambda)
+Traceback (most recent call last):
+  File "replacements/blocks_checks.py", line 103, in <module>
+    scaled()
+  File "replacements/blocks_checks.py", line 90, in scaled
+    le(A,B-log(2))
+  File "sampling/common.py", line 13, in le
+    need(a <= b+3e-10*(1+abs(a)+abs(b)),a,b,*msg)
+  File "sampling/common.py", line 10, in need
+    raise AssertionError(msg)
+AssertionError: (-136.0, -2826.6127506565786)

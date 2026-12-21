@@ -1,0 +1,4 @@
+Gaussian inequality slack at stated constants: 0.0940565876
+Piecewise Gaussian profiles including cutoff tails and sign changes: 311
+Circle integrations, all Walsh entries, costs and inequalities: 566
+Includes 278 sign fields through 3 bits. Gaussian tests are numerical.

@@ -1,0 +1,11 @@
+Exception ignored in: <_io.FileIO name='tilt_checks.py' mode='rb' closefd=True>
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+ResourceWarning: unclosed file <_io.TextIOWrapper name='tilt_checks.py' mode='r' encoding='UTF-8'>
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "<string>", line 138, in <module>
+  File "<string>", line 49, in general
+  File "sampling/common.py", line 10, in need
+    raise AssertionError(msg)
+AssertionError: ([0, 0, 16, 0], Fraction(2, 3), 0.9999999999999999, <class 'float'>, Fraction(5, 6), Fraction(1, 3))

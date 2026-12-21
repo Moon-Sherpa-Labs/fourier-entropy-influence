@@ -1,0 +1,17 @@
+k sum of local entropies 2 0.0
+k sum of local entropies 3 5.54517744
+k sum of local entropies 4 12.29319918
+k sum of local entropies 5 18.86733068
+k sum of local entropies 6 25.11785441
+marker bits vertices count occupied pure degree 6 64 3 4
+marker bits vertices count occupied pure degree 14 16384 19 8
+quotient l n*distance linearization error 1 0.32867641 0.008605817
+quotient l n*distance linearization error 2 0.332785291 0.004414977
+quotient l n*distance linearization error 4 0.334919959 0.002236543
+quotient l n*distance linearization error 8 0.336008205 0.00112567
+quotient l n*distance linearization error 64 0.336972127 0.000141527
+quotient l n*distance linearization error 256 0.33707606 3.5404e-05
+quotient l n*distance linearization error 4096 0.337108565 2.213e-06
+quotient l n*distance linearization error 65536 0.337110597 1.38e-07
+quotient l n*distance linearization error 1048576 0.337110725 8e-09
+PASS. Quotient checks at large l use 32 values, not full graphs.

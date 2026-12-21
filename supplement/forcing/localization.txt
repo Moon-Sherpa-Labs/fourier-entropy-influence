@@ -1,0 +1,3 @@
+isolated graphs, tail masks, translations 94 1552 1552
+extra kernel masks 256
+PASS. Numerical graph identities and marginals. Tiny examples only reach the final threshold at zero missing fraction.

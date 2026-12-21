@@ -1,0 +1,41 @@
+n 1 total 2 trivial 2 less 0 greater 0 interval overlaps 0
+n 2 total 4 trivial 3 less 1 greater 0 interval overlaps 0
+n 3 total 8 trivial 4 less 4 greater 0 interval overlaps 0
+n 4 total 16 trivial 5 less 11 greater 0 interval overlaps 0
+n 5 total 32 trivial 6 less 26 greater 0 interval overlaps 0
+n 6 total 64 trivial 7 less 57 greater 0 interval overlaps 0
+n 7 total 128 trivial 8 less 120 greater 0 interval overlaps 0
+n 8 total 256 trivial 9 less 247 greater 0 interval overlaps 0
+n 9 total 512 trivial 10 less 502 greater 0 interval overlaps 0
+n 10 total 1024 trivial 11 less 1013 greater 0 interval overlaps 0
+n 11 total 2048 trivial 12 less 2036 greater 0 interval overlaps 0
+n 12 total 4096 trivial 13 less 4083 greater 0 interval overlaps 0
+n 13 total 8192 trivial 14 less 8178 greater 0 interval overlaps 0
+n 14 total 16384 trivial 15 less 16367 greater 2 interval overlaps 0
+  negative weight mask 2046 transition mask 1025 gap in 10^-9 nats 1713677 1713678
+  negative weight mask 16368 transition mask 8200 gap in 10^-9 nats 1713677 1713678
+n 15 total 32768 trivial 16 less 32752 greater 0 interval overlaps 0
+n 16 total 65536 trivial 17 less 65519 greater 0 interval overlaps 0
+n 17 total 131072 trivial 18 less 131048 greater 6 interval overlaps 0
+  negative weight mask 126 transition mask 65 gap in 10^-9 nats 253952 253953
+  negative weight mask 8190 transition mask 4097 gap in 10^-9 nats 870435 870436
+  negative weight mask 129024 transition mask 66560 gap in 10^-9 nats 253952 253953
+  negative weight mask 131040 transition mask 65552 gap in 10^-9 nats 870435 870436
+  negative weight mask 131102 transition mask 65553 gap in 10^-9 nats 402173 402174
+  negative weight mask 139262 transition mask 69633 gap in 10^-9 nats 402173 402174
+first certified failure n, profile, transitions (14, 2046, 1025)
+direct flag 1 flip count 28 integer Walsh [-16382, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  H in units of 10^-9 bits 6699424 6699425
+direct flag 1024 flip count 8008 integer Walsh [15444, 572, -308, 132, -28, -20, 28, -12, -12, 28, -20, -28, 132, -308, 572]
+  H in units of 10^-9 bits 1665362593 1665362594
+direct flag 1025 flip count 8036 integer Walsh [-15442, -570, 310, -130, 30, 22, -26, 14, 14, -26, 22, 30, -130, 310, -570]
+  H in units of 10^-9 bits 1674534332 1674534333
+n 14 r 10 gap in units of 10^-9 bits 2472314 2472315
+direct flag 1 flip count 34 integer Walsh [-131070, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  H in units of 10^-9 bits 1020581 1020582
+direct flag 64 flip count 272272 integer Walsh [-87516, 16016, 4004, 0, -572, -176, 132, 128, -28, -112, -28, 128, 132, -176, -572, 0, 4004, 16016]
+  H in units of 10^-9 bits 6187864969 6187864970
+direct flag 65 flip count 272306 integer Walsh [87518, -16014, -4002, 2, 574, 178, -130, -126, 30, 114, 30, -126, -130, 178, 574, 2, -4002, -16014]
+  H in units of 10^-9 bits 6189251927 6189251928
+n 17 r 6 gap in units of 10^-9 bits 366376 366377
+PASS. Integer enclosures and direct spectral reconstruction. Trivial means at most one transition.

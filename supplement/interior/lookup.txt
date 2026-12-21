@@ -1,0 +1,9 @@
+Rational marked label comparisons by full cubes 84
+Lookup limits X/I, Z/I, lost Z/I and lost fraction 1.96497986 1.03577619 0.42131450 0.40676211
+q 0.333 k 3 mean -log w/k 0.20280 target 0.21066 and sampled data price/k 0.16683
+q 0.333 k 6 mean -log w/k 0.21235 target 0.21066 and sampled data price/k 0.16574
+q 0.333 k 9 mean -log w/k 0.20744 target 0.21066 and sampled data price/k 0.16638
+q 0.667 k 3 mean -log w/k 0.42924 target 0.42131 and sampled data price/k 0.23049
+q 0.667 k 6 mean -log w/k 0.42787 target 0.42131 and sampled data price/k 0.25653
+q 0.667 k 9 mean -log w/k 0.41928 target 0.42131 and sampled data price/k 0.27906
+PASS. Sampling is diagnostic only. Numerical integral checks and small exact transforms are separate.

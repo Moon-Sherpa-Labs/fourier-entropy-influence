@@ -1,0 +1,3 @@
+policy 0 {'leaf': 2259, 'trees': 394, 'full': 2281, 'zero': 416, 'mark terms': 13585} largest observed absolute error expectation 0.4992887
+policy 1 {'leaf': 7955, 'trees': 394, 'partial': 2969, 'zero': 1329, 'full': 5921, 'mark terms': 62163} largest observed absolute error expectation 0.7342982
+Exact path laws, occupied mass and energy. Entropy and absolute errors numerical.

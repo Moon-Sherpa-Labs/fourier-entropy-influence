@@ -1,0 +1,16 @@
+Monomial degree 0 weighted second derivative 0 rejected proposal 1
+Monomial degree 2 weighted second derivative 2/3 rejected proposal 1/3
+Exact polynomial integration by parts tests 55
+Parity through six bits. Mixed derivative 1, fair I=n. For two bits at fair bias V2=2.
+Signed-integral tests on synthetic polynomial Y only 5
+Exact rare-family two-site checks 15168
+L   I   H/I   lower omitted error/I at epsilon=1/(3L)
+2 0.75 1.57228 0.01827634
+4 0.375 1.2961 0.01772848
+16 0.078125 0.673077 0.02679299
+128 0.00823975 0.161437 0.03822155
+4096 0.000244856 0.00867998 0.04225356
+262144 3.81496e-06 0.000199468 0.0424933
+1073741824 9.31323e-10 7.96876e-08 0.0424991
+160 numerical two-copy steps. Nonempty entropy/I in bits 6.34345437
+PASS. Tiny cubes direct. Large formulas only. No uniform sign inequality certified.

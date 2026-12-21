@@ -1,0 +1,7 @@
+Conditional subset checks 726
+Explicit selector and template tables {'frozen assignments': 216, 'sets': 206, 'base words': 96000, 'positive frozen discrepancies': 132, 'examples': 6}
+log2 N, selector fraction, K tau, template collision bound, concentration log2 ratio
+28 0.9529513 1.648438 0.0026505 1800
+44 0.7246515 1.049232 0.0010751 275226
+72 0.5662146 1.282396 0.0004015 2753923850
+126 0.428018 0.732797 0.0001311 211214493616577080

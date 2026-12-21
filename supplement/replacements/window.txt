@@ -1,0 +1,11 @@
+Product branch, degree, entropy, selector and full parity {'coefficients': 50176, 'ordinary sensitivities': 34496, 'toy switches': 6}
+ln L, log auxiliary tail exponent over sqrt(L), log block moment lower over target
+16 -5.0043 -4.0999 insufficient
+32 -4.0321 -3.7533 insufficient
+64 -2.8045 -3.4067 insufficient
+256 1.7818 -2.7136 insufficient
+1024 15.968 -2.0204 insufficient
+32768 548.5 -0.28754 insufficient
+65536 1095.3 0.059031 positive
+131072 2188.3 0.4056 positive
+1048576 17482 1.4453 positive

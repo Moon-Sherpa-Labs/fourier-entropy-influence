@@ -1,0 +1,8 @@
+Exact beta comparisons {'partial': 14560, 'integrals': 364}
+All orders for each small law {'laws': 334, 'positive outcomes': 12442, 'rank comparisons': 768}
+Fixed order d, total single-gap cost/I 3 0.1493133
+Fixed order d, total single-gap cost/I 5 0.4132956
+Fixed order d, total single-gap cost/I 9 0.7801464
+Fixed order d, total single-gap cost/I 12 0.9695557
+No earlier anchor, N and first-pair loss 8 1.3579632
+No earlier anchor, N and first-pair loss 1024 6.2341699

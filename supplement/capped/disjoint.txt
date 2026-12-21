@@ -1,0 +1,8 @@
+n=0 families with nonempty subsets=1 Hall tests=2
+n=1 families with nonempty subsets=6 Hall tests=20
+n=2 families with nonempty subsets=96 Hall tests=944
+n=3 families with nonempty subsets=22398 Hall tests=3108708
+EXPECTED FAILURE at n=1. Overlap capacity for empty vs demand: 3/4 1
+EXPECTED FAILURE at n=2. Overlap capacity for empty vs demand: 13/16 1
+n=4 positive deficit in budget. Overlap capacity vs demand: 13/16 1
+PASS. Integer capacities, all label demands on support. Numerical entropy and deficit.

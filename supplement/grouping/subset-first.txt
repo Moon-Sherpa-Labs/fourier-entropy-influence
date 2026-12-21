@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "grouping/subset_checks.py", line 104, in <module>
+    all_laws()
+  File "grouping/subset_checks.py", line 64, in all_laws
+    L,U,M=make_bounds(p,n,a)
+          ^^^^^^^^^^^^^^^^^^
+  File "grouping/common28.py", line 46, in make_bounds
+    need(sum(y)==1 and y[0]>0 and min(y)>=0)
+  File "sampling/common.py", line 10, in need
+    raise AssertionError(msg)
+AssertionError: ()

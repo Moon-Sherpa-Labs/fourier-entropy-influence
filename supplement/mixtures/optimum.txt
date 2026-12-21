@@ -1,0 +1,10 @@
+n 4 through 15 singleton and other thresholds 12 48
+least extra n-scaled margin in 10^-6 bits, rounded down 1096263 at n r 15 0
+least extra n-scaled margin in 10^-6 bits, rounded down 824208 at n r 11 1
+n 16 through 160 singleton and other thresholds 145 6271
+least extra n-scaled margin in 10^-6 bits, rounded down 833901 at n r 28 0
+least extra n-scaled margin in 10^-6 bits, rounded down 963007 at n r 16 1
+n 161 through 1023 singleton and other thresholds 863 254801
+least extra n-scaled margin in 10^-6 bits, rounded down 1111742 at n r 161 0
+least extra n-scaled margin in 10^-6 bits, rounded down 722411 at n r 161 1
+PASS. Threshold comparisons to the one-point lower ratio in 4..1023.

@@ -1,0 +1,6 @@
+normalization OK PASS. Integer and rational checks only. No pruning.
+verify OK PASS. No discrepancies in kept versus discarded sets or maximizers in the checked ranges.
+moves OK PASS. Integer powers for ranking signings, numerical diagnostics for the real inequalities.
+skew_checks OK PASS. Walsh integers. Entropy signs by integer powers for m=2,4. Decimal estimates only otherwise.
+block_checks OK PASS. Integer projections, graph checks and exact coverage. Entropy comparisons are numerical diagnostics.
+PASS. Saved streams and fresh arithmetic checks. Use --full to regenerate scans.

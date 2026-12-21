@@ -1,0 +1,5 @@
+thresholds 6480 peak upper Z, ceil 10^-9 1622531476 at n 27
+minimum certified margin in bits per influence, floor 10^-9 1167005 at n r 30 0
+thresholds 255664 peak upper Z, ceil 10^-9 1415619331 at n 161
+minimum certified margin in bits per influence, floor 10^-9 467664 at n r 1023 0
+PASS. Direct margin times 10000 n exceeds ln(2) times influence for all 262144 representatives.

@@ -1,0 +1,15 @@
+reports 0 data bit 0 cost positive False
+reports 4 data bit 1 cost positive True
+reports 6 data bit 3 cost positive True
+reports 7 data bit 0 cost positive True
+reports 8 data bit 2 cost positive True
+exact agreement on individual report histories 465
+old small-r comparison insufficient at exp(-10), corrected slack 6/25 in ratio
+first harmonic-envelope cycle 32 and decreasing obstruction condition thereafter
+Traceback (most recent call last):
+  File "address_checks.py.orig", line 114, in <module>
+    exact()
+  File "address_checks.py.orig", line 102, in exact
+    r=next(m for m in range(k) if holds(k,m))
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+StopIteration

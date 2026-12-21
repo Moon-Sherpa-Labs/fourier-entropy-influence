@@ -1,0 +1,5 @@
+All choices of A (nonempty) and one first pattern, then full cube, n=0..3: {'budget': 6250, 'lists': 7030, 'nontrivial': 4700, 'higher D in budget': 976}
+Further random lists n=4..7: {'budget': 107, 'lists': 120, 'nontrivial': 106, 'higher D in budget': 9}
+EXPECTED FAILURE of automatic contraction. n=5 D increase 0.2064355568
+Parity partition n=3 has cut/|A|=3/2, D+H=1.
+PASS. Edge and incidence counts exact. Entropies numerical.

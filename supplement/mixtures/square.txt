@@ -1,0 +1,8 @@
+Rejected initial equality check: at cap 1, list (0,1) has slack 2.
+Ordered nonnegative integer lists, specified cap 1 through 4 5694
+First local review: incorrect minimum count, (4), (5), cap, (11), (14) retained.
+n r 1 0 A D W 1 1 1 slack times B*c_r 0
+n r 3 1 A D W 6 6 6 slack times B*c_r 48
+Integer thresholds checked 266241 including direct list expansions 272
+PASS. All comparisons used integer arithmetic.
+At n=6 and r=0, 21/64 exceeds the proposed 5/33. Also 5/8 exceeds 1/3.

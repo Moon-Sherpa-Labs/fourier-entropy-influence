@@ -1,0 +1,6 @@
+Analytic constants certified, including the three G values.
+Scale 1152921504606846976 ln(2) bracket 799144290325165968 799144290325165991
+Dimensions 1..1023, reflected threshold representatives 262144
+Switch index and number of dimensions [(0, 5), (1, 75), (2, 175), (3, 684), (4, 68), (5, 16)]
+CSV SHA256 7be8f08df2e9103d594306710abb8debac9f4f73fdbb4f913c76a83e07bed3d1
+All required lower margins nonnegative in integer enclosures.

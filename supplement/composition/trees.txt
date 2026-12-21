@@ -1,0 +1,13 @@
+Walsh and direct flip identities exact. Recurrences and bounds numerical.
+arity at most 2 trees 120 gates checked 770
+arity at most 3 trees 120 gates checked 500
+arity at most 4 trees 120 gates checked 430
+Shared AND child, independence prediction 0.500 and actual I 1.000
+Binary s0 1.44042009, z at 3/2 0.03973004, moment coefficient 1268.044595
+NAND recurrence s 1.40000000 z 0.50000000, ln(G/I) heights 8 32 64 128 9.7071 1.113e+08 4.7805e+17 8.8184e+36
+NAND recurrence s 1.40000000 z 0.03973004, ln(G/I) heights 8 32 64 128 -1.5444 -4.5424 1.6418e+05 3.0285e+24
+NAND recurrence s 1.44042009 z 0.50000000, ln(G/I) heights 8 32 64 128 7.3482 7.581e+07 3.256e+17 6.0063e+36
+NAND recurrence s 1.44042009 z 0.03973004, ln(G/I) heights 8 32 64 128 -1.7535 -5.9261 -9.9087 5.8021e+15
+NAND recurrence s 1.50000000 z 0.50000000, ln(G/I) heights 8 32 64 128 4.6604 3.8159e+07 1.6389e+17 3.0233e+36
+NAND recurrence s 1.50000000 z 0.03973004, ln(G/I) heights 8 32 64 128 -2.0544 -7.3761 -14.738 -29.919
+PASS. Heights above use recurrences only.

@@ -1,0 +1,19 @@
+Numerical scalar tangent and one-bit moment pairs 40501
+Low-degree norm samples 232
+k j n removed TV conditional_info/Ix curve_excess/Ix
+4 1 3 2 0.200000 1.312934 0.614125
+6 1 4 0 0.000000 2.016987 0.610772
+8 1 8 0 0.000000 2.647245 0.425601
+10 2 5 0 0.000000 2.253419 0.414532
+12 2 8 0 0.000000 2.652644 0.250764
+14 2 10 0 0.000000 2.863427 0.138908
+Sphere reference laws. k j endpoint_phi/t mass_through_left_endpoint_plus_0.01
+20 2 1.8403210 0.1535721
+100 10 1.8403210 0.0616873
+200 20 1.8403210 0.0639603
+400 40 1.8403210 0.0733506
+120 36 1.9712048 0.0828584
+160 64 1.9932104 0.0890366
+200 95 1.9995829 0.0714211
+200 99 1.9999833 0.0838316
+Exact control transforms and 88 walk identities. No asymptotic claim from finite samples.

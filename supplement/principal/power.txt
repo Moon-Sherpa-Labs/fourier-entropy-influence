@@ -1,0 +1,10 @@
+diagnostic width 16 and correction 3, cases, max integration difference and positive excess 1320 4.4e-16 0
+s z delta, optimized quadratic coefficient, max difference 10 4 0.5 -8.6963898e-05 6e-09
+s z delta, optimized quadratic coefficient, max difference 400 -150 0.8 -0.00010634151 1.94e-09
+s z delta, optimized quadratic coefficient, max difference 2000 200 0.97 -3.2302017e-05 6.05e-10
+s z delta, optimized quadratic coefficient, max difference 300 250 0.02 -1.4158998e-07 1.16e-08
+rho 0.05 normalized Gaussian ratios at d=10,100,1000 0.94009 0.933893 0.932986
+rho 0.3 normalized Gaussian ratios at d=10,100,1000 0.730898 0.705814 0.70225
+rho 0.5 normalized Gaussian ratios at d=10,100,1000 0.62335 0.589286 0.58457
+rho 0.95 normalized Gaussian ratios at d=10,100,1000 0.529516 0.412924 0.39592
+PASS. Numerical tests only. Diagnostic parameters do not certify the existential choices.

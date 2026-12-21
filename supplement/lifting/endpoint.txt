@@ -1,0 +1,19 @@
+Fair cube. Integer Walsh numerators, numerical scalar inequalities and entropy.
+n 0 signs 2 positive drift 0 negative drift 0
+n 1 signs 4 positive drift 0 negative drift 0
+n 2 signs 16 positive drift 8 negative drift 2
+n 3 signs 256 positive drift 88 negative drift 160
+n 4 signs 65536 positive drift 9232 negative drift 56294
+72 samples through 10 bits and 72 arbitrary entropy comparisons.
+Scalar lower bounds checked 720
+Majority accumulated degree-two cost divided by influence, binomial method.
+n 3 0.3535534
+n 5 0.4958123
+n 7 0.5846194
+n 11 0.6996067
+n 31 0.9519026
+n 63 1.1198003
+n 127 1.2839887
+n 255 1.4463150
+n 511 1.6076948
+PASS. Numerical growth alone would not establish divergence.

@@ -1,0 +1,4 @@
+n affine cells signs-times-cells positive-mass cases max tested ratios 1 2 8 4 1 0
+n affine cells signs-times-cells positive-mass cases max tested ratios 2 10 160 112 1.0345631 0.69314718
+n affine cells signs-times-cells positive-mass cases max tested ratios 3 50 12800 11008 1.0602518 1.3312351
+PASS. Exact projection, bin and Parseval tests. Noise and loss samples numerical.

@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "<stdin>", line 6, in <module>
+  File "<string>", line 46, in make_bounds
+  File "sampling/common.py", line 10, in need
+    raise AssertionError(msg)
+AssertionError: ({1: Fraction(1, 1)}, Fraction(1, 2), [Fraction(0, 1), Fraction(1, 1)])

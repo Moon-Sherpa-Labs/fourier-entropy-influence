@@ -1,0 +1,3 @@
+nonstationary test [0, -1, -1, 1] [-0.25, 0.0, 0.0, 0.0] derivative 0.1998673
+one-bit T(1,0) 0.34657359 sign maximum 0
+Kernel reduction {'scalar splits': 84435, 'increment bounds': 5000, 'endpoint zeros': 198, 'derivative inequalities': 3560, 'indicator estimates': 270, 'cannot drop derivative': 2815, 'product signs': 1664, 'exact label moments': 920, 'signed partitions': 58}

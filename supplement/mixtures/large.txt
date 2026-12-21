@@ -1,0 +1,4 @@
+Normalizer: all five rational bounds, sum 1.588 < 1.60.
+Central margin lower bound at n=1024 5711/800000
+Four lower bounds at n=1024 3723/500 1498/125 1392/125 207/25
+PASS. Rational endpoint checks for the written analytic argument.

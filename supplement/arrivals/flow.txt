@@ -1,0 +1,3 @@
+Families {'sign': 278, 'vector': 60, 'real': 56} rates 0,7/16,3/4,24/25
+Outcomes counted at these rates including only empty R at zero {'positive outcomes': 8248, 'zero outcomes': 732}
+Exact forward and reverse masses, transform and energy checks. Entropies and derivatives numerical.

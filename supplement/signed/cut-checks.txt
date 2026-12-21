@@ -1,0 +1,11 @@
+1 2 tables, counts by (classes, depth) {(0, 0): 1, (1, 1): 1}
+2 8 tables, counts by (classes, depth) {(0, 0): 1, (1, 1): 7}
+3 128 tables, counts by (classes, depth) {(0, 0): 1, (1, 1): 123, (2, 1): 4}
+4 32768 tables, counts by (classes, depth) {(0, 0): 1, (1, 1): 32271, (2, 1): 496}
+5 400 tables, counts by (classes, depth) {(0, 0): 32, (1, 1): 296, (2, 1): 63, (3, 1): 9}
+6 50 tables, counts by (classes, depth) {(1, 1): 41, (2, 1): 8, (3, 1): 1}
+7 30 tables, counts by (classes, depth) {(1, 1): 21, (2, 1): 6, (3, 1): 1, (4, 1): 2}
+8 10 tables, counts by (classes, depth) {(1, 1): 8, (4, 1): 1, (6, 1): 1}
+concentric layers 7 (4, 2)
+concentric layers 11 (6, 3)
+PASS. All tables through four bits modulo global sign, larger samples and nested examples.

@@ -1,0 +1,8 @@
+All signs n=0..3 278 events with initial k control bits 3966
+Every control label on four small grids, extensions 15794
+Address Fourier character rows through k=4. Full data tables through k=3.
+Short wave test k,n 2 12 mass, W, J/W display 0.8828125 0.1699219 4
+Short wave test k,n 3 32 mass, W, J/W display 0.9988908 0.0016634 8
+Short wave test k,n 4 128 mass, W, J/W display 0.6858286 0.2489173 16
+Short wave test k,n 5 256 mass, W, J/W display 0.9999943 0.0000070 32
+Grid, cut and Fourier identities exact. Entropy checks numerical.

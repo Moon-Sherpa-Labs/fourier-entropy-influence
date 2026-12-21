@@ -1,0 +1,6 @@
+Reports and sequential comparisons {'bounds': 1336, 'exact dual equality': 633, 'orders': 2703, 'telescoping identities': 7942, 'strict': 564}
+Largest numerical interval width in nats 0.000775168
+Product formula comparisons 128
+Repeated site law n, price difference/I 2 0.34657359
+Repeated site law n, price difference/I 4 0.51986039
+Repeated site law n, price difference/I 8 0.60650378

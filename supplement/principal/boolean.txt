@@ -1,0 +1,7 @@
+relative to I_x, activation, within count, conditional count, singleton, combined linear, curve, width, moment
+splits 4 max ratios 0 0 0 0 0 0 1 1
+splits 48 max ratios 0.346574 0.477386 1.03972 0.693147 1.38629 1.38629 1 1.12755
+splits 1792 max ratios 0.482229 0.657729 1.57148 0.693147 1.84613 1.94863 1 1.18185
+splits 80 max ratios 0.367811 0.754747 1.0822 0.621227 1.25548 1.94863 1.06678 1.12755
+splits 10 max ratios 0.366434 0 0.812707 0.575646 0.812707 1.38629 1 1
+PASS. Exact raw transforms, derivative and two-copy identities. Ratio tests numerical only.

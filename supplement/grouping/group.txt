@@ -1,0 +1,4 @@
+Grouped parity checks {'signed restrictions': 77942, 'maps': 10518, 'pair states': 18647, 'conditional identities': 930, 'cases': 978, 'two sided': 672, 'cancelled labels': 61600}
+One group [1, 0, 0, 1] parity entropy, untruncated bound 0.0 0.0
+One group [1, 1, 1, 1] parity entropy, untruncated bound 0.69314718 0.0
+Even-count recursions 500

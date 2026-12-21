@@ -1,0 +1,12 @@
+Fields {'sign': 278, 'vector': 60, 'real': 56} sections indexed by retained sets 2862 thinning rates 5
+Input logarithm positive, negative 9 63
+Traceback (most recent call last):
+  File "collars/local_checks.py", line 82, in <module>
+    main()
+  File "collars/local_checks.py", line 78, in main
+    a=stats([(10000+z*sign(x),) for x in cube(n)])
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "collars/local_checks.py", line 78, in <listcomp>
+    a=stats([(10000+z*sign(x),) for x in cube(n)])
+                      ^^^^
+NameError: name 'sign' is not defined. Did you mean: 'signs'?
